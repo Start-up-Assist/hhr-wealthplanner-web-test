@@ -1,0 +1,6 @@
+{
+  "_hinweis": "Historische Renditen im Renditeassistenten. anzeigen=false blendet alles aus. anbieter_aus: deutsche_boerse, stoxx, sp, nasdaq, msci, bloomberg, bvi. reihen_aus: dax, mdax, stoxx600, sp500, nasdaq100, msci_world, msci_acwi, msci_em, msci_japan, rex, bloomberg_staat10, bloomberg_unternehmen, bvi_geldmarkt, bvi_immobilien, bvi_misch_renten, bvi_misch_ausgewogen, bvi_misch_aktien",
+  "anzeigen": false,
+  "anbieter_aus": [],
+  "reihen_aus": []
+}

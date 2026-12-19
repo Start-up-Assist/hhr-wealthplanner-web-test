@@ -1,0 +1,570 @@
+{
+ "_sprachen": [
+  "de",
+  "en",
+  "fr",
+  "it",
+  "es",
+  "pt",
+  "pl",
+  "tr",
+  "uk",
+  "el"
+ ],
+ "anleitung": [
+  {
+   "art": "h",
+   "t": [
+    "Anleitung zum HHR WealthPlanner",
+    "Guide to HHR WealthPlanner",
+    "Guide de HHR WealthPlanner",
+    "Guida a HHR WealthPlanner",
+    "Guía de HHR WealthPlanner",
+    "Guia do HHR WealthPlanner",
+    "Instrukcja HHR WealthPlanner",
+    "HHR WealthPlanner kılavuzu",
+    "Інструкція до HHR WealthPlanner",
+    "Οδηγός του HHR WealthPlanner"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Schön, dass du dich für den HHR WealthPlanner entschieden hast! Die App hilft dir, deine Altersvorsorge zu planen: Wie viel Geld brauchst du im Ruhestand, wie viel bringen Rente und andere Einkünfte, und wie viel musst du zusätzlich sparen?",
+    "Great that you have chosen HHR WealthPlanner! The app helps you plan your retirement: how much money will you need in retirement, how much will your pension and other income provide, and how much more do you need to save?",
+    "Merci d'avoir choisi HHR WealthPlanner ! L'application vous aide à planifier votre retraite : de combien d'argent aurez-vous besoin, combien vous apporteront la pension et les autres revenus, et combien devez-vous épargner en plus ?",
+    "Che bello che tu abbia scelto HHR WealthPlanner! L'app ti aiuta a pianificare la tua previdenza: di quanto denaro avrai bisogno in pensione, quanto porteranno pensione e altri redditi e quanto devi risparmiare in più?",
+    "¡Gracias por elegir HHR WealthPlanner! La app le ayuda a planificar su jubilación: cuánto dinero necesitará, cuánto aportarán la pensión y otros ingresos y cuánto debe ahorrar adicionalmente.",
+    "Obrigado por escolher o HHR WealthPlanner! A app ajuda-o a planear a sua reforma: de quanto dinheiro vai precisar, quanto trazem a pensão e outros rendimentos e quanto precisa de poupar adicionalmente?",
+    "Miło, że wybierasz HHR WealthPlanner! Aplikacja pomaga zaplanować zabezpieczenie emerytalne: ile pieniędzy będziesz potrzebować na emeryturze, ile dadzą emerytura i inne dochody i ile musisz dodatkowo oszczędzać?",
+    "HHR WealthPlanner'ı seçtiğiniz için teşekkürler! Uygulama emekliliğinizi planlamanıza yardımcı olur: Emeklilikte ne kadar paraya ihtiyacınız olacak, emekli maaşı ve diğer gelirler ne kadar getirecek ve ne kadar ek birikim yapmanız gerekiyor?",
+    "Дякуємо, що обрали HHR WealthPlanner! Застосунок допоможе спланувати пенсійне забезпечення: скільки грошей вам знадобиться на пенсії, скільки дадуть пенсія та інші доходи і скільки потрібно додатково заощадити?",
+    "Χαιρόμαστε που επιλέξατε το HHR WealthPlanner! Η εφαρμογή σάς βοηθά να σχεδιάσετε τη σύνταξή σας: πόσα χρήματα θα χρειάζεστε, πόσα θα αποφέρουν η σύνταξη και τα άλλα εισοδήματα και πόσα πρέπει να αποταμιεύσετε επιπλέον;"
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "Was die App für dich ausrechnet",
+    "What the app calculates for you",
+    "Ce que l'application calcule pour vous",
+    "Cosa calcola l'app per te",
+    "Lo que la app calcula para usted",
+    "O que a app calcula para si",
+    "Co aplikacja dla Ciebie oblicza",
+    "Uygulamanın sizin için hesapladıkları",
+    "Що застосунок розраховує для вас",
+    "Τι υπολογίζει η εφαρμογή για εσάς"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "• die monatliche Versorgungslücke zwischen Bedarf und Nettoeinkünften bei Rentenbeginn,\n• das Kapital, das du bei Rentenbeginn brauchst, ganz aufgebraucht oder mit Restkapital für Erben,\n• dein vorhandenes Vermögen bei Rentenbeginn,\n• die zusätzliche Sparrate pro Monat,\n• wie sich dein Vermögen bis zu einem frei gewählten Zeitpunkt entwickelt, auch ganz ohne Ruhestandsplanung.",
+    "• the monthly pension gap between needs and net income at retirement,\n• the capital you need at retirement, fully used up or with remaining capital for heirs,\n• your existing assets at retirement,\n• the additional monthly savings,\n• how your assets develop up to a freely chosen point in time, even without retirement planning.",
+    "• l'écart de retraite mensuel entre besoins et revenus nets au départ à la retraite,\n• le capital nécessaire au départ à la retraite, entièrement consommé ou avec un capital restant pour les héritiers,\n• votre patrimoine existant au départ à la retraite,\n• l'épargne mensuelle supplémentaire,\n• l'évolution de votre patrimoine jusqu'à une date librement choisie, même sans planification de la retraite.",
+    "• la lacuna previdenziale mensile tra fabbisogno e redditi netti all'inizio della pensione,\n• il capitale necessario all'inizio della pensione, consumato del tutto o con capitale residuo per gli eredi,\n• il tuo patrimonio esistente all'inizio della pensione,\n• il risparmio mensile aggiuntivo,\n• come si sviluppa il tuo patrimonio fino a un momento scelto liberamente, anche senza pianificazione della pensione.",
+    "• la brecha de pensión mensual entre necesidades e ingresos netos al inicio de la jubilación,\n• el capital necesario al inicio de la jubilación, consumido por completo o con capital restante para herederos,\n• su patrimonio existente al inicio de la jubilación,\n• el ahorro mensual adicional,\n• cómo evoluciona su patrimonio hasta un momento elegido libremente, incluso sin planificación de la jubilación.",
+    "• a lacuna de reforma mensal entre necessidades e rendimentos líquidos no início da reforma,\n• o capital necessário no início da reforma, totalmente consumido ou com capital restante para herdeiros,\n• o seu património existente no início da reforma,\n• a poupança mensal adicional,\n• como evolui o seu património até um momento escolhido livremente, mesmo sem planeamento da reforma.",
+    "• miesięczną lukę emerytalną między potrzebami a dochodami netto na początku emerytury,\n• kapitał potrzebny na początku emerytury, w pełni wykorzystany lub z kapitałem pozostałym dla spadkobierców,\n• Twój istniejący majątek na początku emerytury,\n• dodatkową miesięczną kwotę oszczędzania,\n• jak rozwija się Twój majątek do dowolnie wybranego momentu, także bez planowania emerytury.",
+    "• emeklilik başlangıcında ihtiyaç ile net gelirler arasındaki aylık emeklilik açığı,\n• emeklilik başlangıcında gereken sermaye, tamamen tüketilerek veya mirasçılar için kalan sermayeyle,\n• emeklilik başlangıcındaki mevcut varlıklarınız,\n• ek aylık birikim tutarı,\n• emeklilik planlaması olmadan da, varlıklarınızın serbestçe seçilen bir zamana kadar nasıl geliştiği.",
+    "• щомісячний пенсійний розрив між потребами та чистим доходом на початку пенсії,\n• капітал, потрібний на початку пенсії, повністю використаний або із залишком для спадкоємців,\n• ваш наявний капітал на початку пенсії,\n• додаткові щомісячні заощадження,\n• як розвивається ваш капітал до вільно вибраного моменту, навіть без планування пенсії.",
+    "• το μηνιαίο συνταξιοδοτικό κενό μεταξύ αναγκών και καθαρών εισοδημάτων κατά την έναρξη της σύνταξης,\n• το κεφάλαιο που χρειάζεστε κατά την έναρξη της σύνταξης, πλήρως αναλωμένο ή με υπόλοιπο για κληρονόμους,\n• την υφιστάμενη περιουσία σας κατά την έναρξη της σύνταξης,\n• την πρόσθετη μηνιαία αποταμίευση,\n• πώς εξελίσσεται η περιουσία σας έως ένα ελεύθερα επιλεγμένο σημείο, ακόμη και χωρίς σχεδιασμό σύνταξης."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "Erste Schritte",
+    "First steps",
+    "Premiers pas",
+    "Primi passi",
+    "Primeros pasos",
+    "Primeiros passos",
+    "Pierwsze kroki",
+    "İlk adımlar",
+    "Перші кроки",
+    "Πρώτα βήματα"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "1. Lege unter „Meine Planungen“ mit „Neue Planung“ eine Planung an und gib ihr einen Namen.\n2. Links (am PC) bzw. im Menü ☰ (am Handy) findest du die Eingaben. Arbeite sie am besten der Reihe nach durch.\n3. Im „Überblick“ siehst du jedes Ergebnis sofort.",
+    "1. Under “My plans”, create a plan with “New plan” and give it a name.\n2. You will find the inputs on the left (on a PC) or in the ☰ menu (on a phone). It is best to work through them in order.\n3. In the “Overview” you see every result immediately.",
+    "1. Sous « Mes planifications », créez une planification avec « Nouvelle planification » et donnez-lui un nom.\n2. Les saisies se trouvent à gauche (sur PC) ou dans le menu ☰ (sur mobile). Le mieux est de les remplir dans l'ordre.\n3. Dans la « Vue d'ensemble », vous voyez chaque résultat immédiatement.",
+    "1. In «Le mie pianificazioni» crea una pianificazione con «Nuova pianificazione» e dalle un nome.\n2. I dati da inserire si trovano a sinistra (sul PC) o nel menu ☰ (sullo smartphone). È meglio compilarli nell'ordine.\n3. Nella «Panoramica» vedi subito ogni risultato.",
+    "1. En «Mis planificaciones», cree una planificación con «Nueva planificación» y póngale un nombre.\n2. Las entradas están a la izquierda (en el PC) o en el menú ☰ (en el móvil). Lo mejor es completarlas en orden.\n3. En «Resumen» verá cada resultado de inmediato.",
+    "1. Em «Os meus planeamentos», crie um planeamento com «Novo planeamento» e dê-lhe um nome.\n2. Os dados encontram-se à esquerda (no PC) ou no menu ☰ (no telemóvel). O melhor é preenchê-los por ordem.\n3. Na «Visão geral» vê cada resultado de imediato.",
+    "1. W sekcji „Moje plany” utwórz plan przyciskiem „Nowy plan” i nadaj mu nazwę.\n2. Dane do wprowadzenia znajdziesz po lewej (na komputerze) lub w menu ☰ (na telefonie). Najlepiej uzupełniaj je po kolei.\n3. W „Przeglądzie” od razu widzisz każdy wynik.",
+    "1. “Planlarım” altında “Yeni plan” ile bir plan oluşturun ve ona bir ad verin.\n2. Girdileri solda (bilgisayarda) veya ☰ menüsünde (telefonda) bulabilirsiniz. En iyisi bunları sırayla doldurmaktır.\n3. “Genel bakış” bölümünde her sonucu hemen görürsünüz.",
+    "1. У розділі «Мої плани» створіть план кнопкою «Новий план» і дайте йому назву.\n2. Поля для введення ви знайдете ліворуч (на комп'ютері) або в меню ☰ (на телефоні). Найкраще заповнювати їх по черзі.\n3. В «Огляді» ви одразу бачите кожен результат.",
+    "1. Στα «Τα σχέδιά μου» δημιουργήστε ένα σχέδιο με «Νέο σχέδιο» και δώστε του όνομα.\n2. Τις καταχωρίσεις θα τις βρείτε αριστερά (σε υπολογιστή) ή στο μενού ☰ (σε κινητό). Καλύτερα να τις συμπληρώσετε με τη σειρά.\n3. Στην «Επισκόπηση» βλέπετε αμέσως κάθε αποτέλεσμα."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "Die Eingaben der Reihe nach",
+    "The inputs in order",
+    "Les saisies dans l'ordre",
+    "I dati nell'ordine",
+    "Las entradas en orden",
+    "Os dados por ordem",
+    "Dane po kolei",
+    "Sırayla girdiler",
+    "Введення по черзі",
+    "Οι καταχωρίσεις με τη σειρά"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "• Bedarf im Ruhestand: dein monatlicher Bedarf in heutigem Geld. Der Budget-Assistent hilft, ihn aus 20 Ausgabeposten zu ermitteln.\n• Einkünfte im Ruhestand: gesetzliche Rente, Betriebsrente, Mieten usw., netto oder brutto (nur Deutschland).\n• Rentenbeginn und Ruhestand: Zeit bis zur Rente in Jahren und Monaten oder Geburtsmonat, Geburtsjahr und Rentenalter (monatsgenau), Dauer des Ruhestands, Rendite, Inflation und Restkapital.\n• Vorhandenes Vermögen: als Sammelbetrag oder als einzelne Verträge wie Tagesgeld, Sparplan, Festgeld oder Lebensversicherung.\n• Zusätzlicher Sparplan: Rendite, Kosten und Steuer des Sparplans, mit dem du die Lücke schließt. Der Renditeassistent hilft bei der Renditeannahme.",
+    "• Needs in retirement: your monthly needs in today's money. The budget assistant helps you work them out from 20 expense items.\n• Income in retirement: statutory pension, company pension, rents etc., net or gross (Germany only).\n• Retirement start and retirement: time until retirement in years and months, or birth month, year of birth and retirement age (to the month), length of retirement, return, inflation and remaining capital.\n• Existing assets: as a combined amount or as individual contracts such as overnight money, savings plan, term deposit or life insurance.\n• Additional savings plan: return, costs and tax of the savings plan with which you close the gap. The return assistant helps with the return assumption.",
+    "• Besoins à la retraite : vos besoins mensuels en valeur d'aujourd'hui. L'assistant budget vous aide à les déterminer à partir de 20 postes de dépenses.\n• Revenus à la retraite : pension légale, retraite d'entreprise, loyers, etc., nets ou bruts (Allemagne uniquement).\n• Départ et retraite : temps jusqu'à la retraite en années et en mois, ou mois de naissance, année de naissance et âge de la retraite (au mois près), durée de la retraite, rendement, inflation et capital restant.\n• Patrimoine existant : en montant global ou en contrats individuels comme compte sur livret, plan d'épargne, dépôt à terme ou assurance vie.\n• Plan d'épargne supplémentaire : rendement, frais et impôt du plan d'épargne avec lequel vous comblez l'écart. L'assistant de rendement vous aide pour l'hypothèse de rendement.",
+    "• Fabbisogno in pensione: il tuo fabbisogno mensile in valori di oggi. L'assistente budget ti aiuta a calcolarlo da 20 voci di spesa.\n• Redditi in pensione: pensione pubblica, pensione aziendale, affitti ecc., netti o lordi (solo Germania).\n• Inizio e durata della pensione: tempo fino alla pensione in anni e mesi oppure mese di nascita, anno di nascita ed età pensionabile (al mese), durata della pensione, rendimento, inflazione e capitale residuo.\n• Patrimonio esistente: come importo complessivo o come singoli contratti, per esempio conto deposito, piano di risparmio, deposito vincolato o assicurazione sulla vita.\n• Piano di risparmio aggiuntivo: rendimento, costi e imposte del piano con cui colmi il divario. L'assistente rendimento ti aiuta con l'ipotesi di rendimento.",
+    "• Necesidades en la jubilación: sus necesidades mensuales en valor actual. El asistente de presupuesto le ayuda a calcularlas a partir de 20 conceptos de gasto.\n• Ingresos en la jubilación: pensión pública, pensión de empresa, alquileres, etc., en neto o en bruto (solo Alemania).\n• Inicio y periodo de jubilación: tiempo hasta la jubilación en años y meses, o mes de nacimiento, año de nacimiento y edad de jubilación (con precisión mensual), duración de la jubilación, rentabilidad, inflación y capital restante.\n• Patrimonio existente: como importe global o como contratos individuales, por ejemplo cuenta de ahorro, plan de ahorro, depósito a plazo o seguro de vida.\n• Plan de ahorro adicional: rentabilidad, costes e impuestos del plan con el que cubre el déficit. El asistente de rentabilidad le ayuda con el supuesto de rentabilidad.",
+    "• Necessidades na reforma: as suas necessidades mensais em valores de hoje. O assistente de orçamento ajuda a determiná-las a partir de 20 rubricas de despesa.\n• Rendimentos na reforma: pensão pública, pensão de empresa, rendas, etc., em líquido ou bruto (apenas Alemanha).\n• Início e período de reforma: tempo até à reforma em anos e meses, ou mês de nascimento, ano de nascimento e idade de reforma (ao mês), duração da reforma, rendibilidade, inflação e capital restante.\n• Património existente: como montante global ou como contratos individuais, por exemplo depósito à ordem, plano de poupança, depósito a prazo ou seguro de vida.\n• Plano de poupança adicional: rendibilidade, custos e impostos do plano com que cobre o défice. O assistente de rendibilidade ajuda no pressuposto de rendibilidade.",
+    "• Potrzeby na emeryturze: Twoje miesięczne potrzeby w dzisiejszej wartości. Asystent budżetu pomaga je ustalić na podstawie 20 pozycji wydatków.\n• Dochody na emeryturze: emerytura ustawowa, emerytura zakładowa, czynsze itp., netto lub brutto (tylko Niemcy).\n• Początek i okres emerytury: czas do emerytury w latach i miesiącach lub miesiąc urodzenia, rok urodzenia i wiek emerytalny (z dokładnością do miesiąca), długość emerytury, stopa zwrotu, inflacja i kapitał pozostały.\n• Istniejący majątek: jako kwota łączna lub jako pojedyncze umowy, np. lokata overnight, plan oszczędnościowy, lokata terminowa lub ubezpieczenie na życie.\n• Dodatkowy plan oszczędnościowy: stopa zwrotu, koszty i podatek planu, którym zamykasz lukę. Asystent stopy zwrotu pomaga w założeniu stopy zwrotu.",
+    "• Emeklilikte ihtiyaç: bugünkü parayla aylık ihtiyacınız. Bütçe asistanı bunu 20 gider kaleminden belirlemenize yardımcı olur.\n• Emeklilikte gelirler: yasal emeklilik maaşı, işyeri emekliliği, kiralar vb., net veya brüt (yalnızca Almanya).\n• Emeklilik başlangıcı ve emeklilik: yıl ve ay olarak emekliliğe kalan süre veya doğum ayı, doğum yılı ve emeklilik yaşı (ay bazında), emeklilik süresi, getiri, enflasyon ve kalan sermaye.\n• Mevcut varlıklar: toplu tutar olarak veya vadesiz mevduat, birikim planı, vadeli mevduat ya da hayat sigortası gibi tekil sözleşmeler olarak.\n• Ek birikim planı: açığı kapattığınız birikim planının getirisi, maliyetleri ve vergisi. Getiri asistanı getiri varsayımında yardımcı olur.",
+    "• Потреби на пенсії: ваші щомісячні потреби в сьогоднішніх цінах. Бюджетний помічник допоможе визначити їх за 20 статтями витрат.\n• Доходи на пенсії: державна пенсія, корпоративна пенсія, оренда тощо, нетто або брутто (лише Німеччина).\n• Початок і період пенсії: час до пенсії в роках і місяцях або місяць народження, рік народження та пенсійний вік (з точністю до місяця), тривалість пенсії, дохідність, інфляція та залишок капіталу.\n• Наявний капітал: як загальна сума або як окремі договори, наприклад депозит до запитання, план заощаджень, строковий депозит чи страхування життя.\n• Додатковий план заощаджень: дохідність, витрати й податок плану, яким ви закриваєте дефіцит. Помічник дохідності допоможе з припущенням щодо дохідності.",
+    "• Ανάγκες στη σύνταξη: οι μηνιαίες ανάγκες σας σε σημερινές τιμές. Ο βοηθός προϋπολογισμού βοηθά να τις υπολογίσετε από 20 κατηγορίες δαπανών.\n• Εισοδήματα στη σύνταξη: νόμιμη σύνταξη, επαγγελματική σύνταξη, ενοίκια κ.λπ., καθαρά ή μικτά (μόνο Γερμανία).\n• Έναρξη και περίοδος σύνταξης: χρόνος έως τη σύνταξη σε έτη και μήνες ή μήνας γέννησης, έτος γέννησης και ηλικία συνταξιοδότησης (με ακρίβεια μήνα), διάρκεια σύνταξης, απόδοση, πληθωρισμός και υπόλοιπο κεφαλαίου.\n• Υφιστάμενη περιουσία: ως συνολικό ποσό ή ως μεμονωμένα συμβόλαια, π.χ. λογαριασμός ταμιευτηρίου, πρόγραμμα αποταμίευσης, προθεσμιακή κατάθεση ή ασφάλεια ζωής.\n• Πρόσθετο πρόγραμμα αποταμίευσης: απόδοση, κόστος και φόρος του προγράμματος με το οποίο καλύπτετε το κενό. Ο βοηθός απόδοσης βοηθά στην παραδοχή απόδοσης."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "Praktische Bedienung",
+    "Handy tips",
+    "Conseils d'utilisation",
+    "Uso pratico",
+    "Uso práctico",
+    "Utilização prática",
+    "Praktyczna obsługa",
+    "Pratik kullanım",
+    "Практичні поради",
+    "Πρακτική χρήση"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "• ⓘ: Zu vielen Feldern gibt es eine Erläuterung.\n• Alle Eingaben werden sofort gespeichert.\n• Renditen über 8 % pro Jahr sind sehr optimistisch; die App weist dann darauf hin.\n• Mit dem Schalter „Sensitivität“ im Überblick siehst du, wie sich 1 Prozentpunkt weniger oder mehr Rendite auswirkt.",
+    "• ⓘ: many fields have an explanation.\n• All inputs are saved immediately.\n• Returns above 8 % per year are very optimistic; the app then points this out.\n• With the “Sensitivity” switch in the overview you can see the effect of 1 percentage point less or more return.",
+    "• ⓘ : de nombreux champs disposent d'une explication.\n• Toutes les saisies sont enregistrées immédiatement.\n• Des rendements supérieurs à 8 % par an sont très optimistes ; l'application le signale alors.\n• Avec le bouton « Sensibilité » dans la vue d'ensemble, vous voyez l'effet d'un point de pourcentage de rendement en moins ou en plus.",
+    "• ⓘ: per molti campi è disponibile una spiegazione.\n• Tutti i dati vengono salvati subito.\n• Rendimenti superiori all'8 % annuo sono molto ottimistici; in tal caso l'app lo segnala.\n• Con l'interruttore «Sensibilità» nella panoramica vedi l'effetto di 1 punto percentuale di rendimento in meno o in più.",
+    "• ⓘ: muchos campos tienen una explicación.\n• Todas las entradas se guardan de inmediato.\n• Las rentabilidades superiores al 8 % anual son muy optimistas; la app lo indica entonces.\n• Con el interruptor «Sensibilidad» del resumen verá el efecto de 1 punto porcentual menos o más de rentabilidad.",
+    "• ⓘ: muitos campos têm uma explicação.\n• Todos os dados são guardados de imediato.\n• Rendibilidades superiores a 8 % ao ano são muito otimistas; a app indica-o nesse caso.\n• Com o interruptor «Sensibilidade» na visão geral vê o efeito de 1 ponto percentual a menos ou a mais de rendibilidade.",
+    "• ⓘ: wiele pól ma wyjaśnienie.\n• Wszystkie dane są zapisywane od razu.\n• Stopy zwrotu powyżej 8 % rocznie są bardzo optymistyczne; aplikacja wtedy o tym informuje.\n• Przełącznikiem „Wrażliwość” w przeglądzie zobaczysz wpływ stopy zwrotu niższej lub wyższej o 1 punkt procentowy.",
+    "• ⓘ: Birçok alan için açıklama bulunur.\n• Tüm girdiler hemen kaydedilir.\n• Yıllık %8'in üzerindeki getiriler çok iyimserdir; uygulama bu durumda uyarır.\n• Genel bakıştaki “Duyarlılık” anahtarıyla getirinin 1 yüzde puan düşük veya yüksek olmasının etkisini görürsünüz.",
+    "• ⓘ: для багатьох полів є пояснення.\n• Усі дані зберігаються одразу.\n• Дохідність понад 8 % на рік дуже оптимістична; застосунок тоді на це вказує.\n• Перемикачем «Чутливість» в огляді ви побачите вплив дохідності на 1 процентний пункт меншої або більшої.",
+    "• ⓘ: πολλά πεδία έχουν επεξήγηση.\n• Όλες οι καταχωρίσεις αποθηκεύονται αμέσως.\n• Αποδόσεις άνω του 8 % ετησίως είναι πολύ αισιόδοξες· η εφαρμογή τότε το επισημαίνει.\n• Με τον διακόπτη «Ευαισθησία» στην επισκόπηση βλέπετε την επίδραση απόδοσης 1 ποσοστιαία μονάδα χαμηλότερης ή υψηλότερης."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "Ausgeben und sichern",
+    "Output and backup",
+    "Exporter et sauvegarder",
+    "Stampa e salvataggio",
+    "Exportar y guardar",
+    "Exportar e guardar",
+    "Wyniki i zabezpieczanie",
+    "Çıktı ve yedekleme",
+    "Вивід і збереження",
+    "Εξαγωγή και αντίγραφο ασφαλείας"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Unter „Bericht und Sichern“ erstellst du einen PDF-Bericht mit 7 Kapiteln, auf Wunsch mit Kapitel 8 „Rechenweg im Einzelnen“ (Schalter „Rechenweg anzeigen“ im Überblick). Deine Planungen werden nur auf diesem Gerät gespeichert und nicht übertragen. Sichere wichtige Planungen zusätzlich als Datei; laden kannst du sie auf der Startseite mit „Gesicherte Planung laden“.",
+    "Under “Report and backup” you create a PDF report with 7 chapters, optionally with chapter 8 “Calculation in detail” (“Show calculation” switch in the overview). Your plans are stored only on this device and are not transmitted. Also back up important plans as a file; you can load them on the start page with “Load saved plan”.",
+    "Sous « Rapport et sauvegarde », vous créez un rapport PDF de 7 chapitres, et sur demande avec le chapitre 8 « Calcul en détail » (interrupteur « Afficher le calcul » dans la vue d'ensemble). Vos planifications sont enregistrées uniquement sur cet appareil et ne sont pas transmises. Sauvegardez en plus les planifications importantes dans un fichier ; vous pouvez les charger sur la page d'accueil avec « Charger une planification sauvegardée ».",
+    "In «Rapporto e salvataggio» crei un rapporto PDF di 7 capitoli, a richiesta con il capitolo 8 “Calcolo nel dettaglio” (interruttore “Mostra il calcolo” nella panoramica). Le tue pianificazioni vengono salvate solo su questo dispositivo e non vengono trasmesse. Salva anche come file le pianificazioni importanti; puoi caricarle nella pagina iniziale con «Carica pianificazione salvata».",
+    "En «Informe y copia de seguridad» crea un informe PDF de 7 capítulos y, si lo desea, con el capítulo 8 «Cálculo en detalle» (interruptor «Mostrar el cálculo» en el resumen). Sus planificaciones se guardan solo en este dispositivo y no se transmiten. Guarde además las planificaciones importantes como archivo; puede cargarlas en la página de inicio con «Cargar planificación guardada».",
+    "Em «Relatório e cópia de segurança» cria um relatório PDF com 7 capítulos e, se desejar, com o capítulo 8 «Cálculo em pormenor» (interruptor «Mostrar o cálculo» na visão geral). Os seus planeamentos são guardados apenas neste dispositivo e não são transmitidos. Guarde também os planeamentos importantes como ficheiro; pode carregá-los na página inicial com «Carregar planeamento guardado».",
+    "W sekcji „Raport i zabezpieczenie” tworzysz raport PDF z 7 rozdziałami, na życzenie z rozdziałem 8 „Szczegółowy sposób obliczenia” (przełącznik „Pokaż obliczenie” w przeglądzie). Twoje plany są zapisywane tylko na tym urządzeniu i nie są przesyłane. Ważne plany zabezpiecz dodatkowo jako plik; wczytasz je na stronie startowej przyciskiem „Wczytaj zabezpieczony plan”.",
+    "“Rapor ve yedekleme” bölümünde 7 bölümlük, isteğe bağlı olarak 8. bölüm “Ayrıntılı hesaplama” ile (genel bakıştaki “Hesaplamayı göster” anahtarı) bir PDF raporu oluşturursunuz. Planlarınız yalnızca bu cihazda saklanır ve aktarılmaz. Önemli planları ayrıca dosya olarak yedekleyin; başlangıç sayfasında “Yedeklenen planı yükle” ile yükleyebilirsiniz.",
+    "У розділі «Звіт і збереження» ви створюєте PDF-звіт із 7 розділів, за бажанням – із розділом 8 «Детальний розрахунок» (перемикач «Показати розрахунок» в огляді). Ваші плани зберігаються лише на цьому пристрої й нікуди не передаються. Важливі плани додатково збережіть у файл; завантажити їх можна на стартовій сторінці кнопкою «Завантажити збережений план».",
+    "Στο «Αναφορά και αντίγραφο ασφαλείας» δημιουργείτε αναφορά PDF με 7 κεφάλαια, και αν το επιθυμείτε με το κεφάλαιο 8 «Αναλυτικός υπολογισμός» (διακόπτης «Εμφάνιση υπολογισμού» στην επισκόπηση). Τα σχέδιά σας αποθηκεύονται μόνο σε αυτή τη συσκευή και δεν διαβιβάζονται. Αποθηκεύστε επιπλέον τα σημαντικά σχέδια ως αρχείο· μπορείτε να τα φορτώσετε στην αρχική σελίδα με «Φόρτωση αποθηκευμένου σχεδίου»."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "Wichtiger Hinweis",
+    "Important note",
+    "Remarque importante",
+    "Avviso importante",
+    "Aviso importante",
+    "Aviso importante",
+    "Ważna informacja",
+    "Önemli not",
+    "Важлива примітка",
+    "Σημαντική σημείωση"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Die App rechnet mit deinen Annahmen und vereinfachten Regeln. Sie ist keine Steuer- oder Anlageberatung. Bitte sprich mit deinem Steuerberater oder Anlageberater.",
+    "The app calculates with your assumptions and simplified rules. It is not tax or investment advice. Please talk to your tax adviser or investment adviser.",
+    "L'application calcule avec vos hypothèses et des règles simplifiées. Elle ne constitue pas un conseil fiscal ou en placement. Veuillez consulter votre conseiller fiscal ou financier.",
+    "L'app calcola con le tue ipotesi e regole semplificate. Non è una consulenza fiscale o d'investimento. Parla con il tuo consulente fiscale o finanziario.",
+    "La app calcula con sus supuestos y reglas simplificadas. No constituye asesoramiento fiscal ni de inversión. Consulte a su asesor fiscal o financiero.",
+    "A app calcula com os seus pressupostos e regras simplificadas. Não constitui aconselhamento fiscal nem de investimento. Consulte o seu consultor fiscal ou financeiro.",
+    "Aplikacja liczy według Twoich założeń i uproszczonych zasad. Nie jest doradztwem podatkowym ani inwestycyjnym. Skonsultuj się ze swoim doradcą podatkowym lub inwestycyjnym.",
+    "Uygulama varsayımlarınız ve basitleştirilmiş kurallarla hesaplar. Vergi veya yatırım danışmanlığı değildir. Lütfen vergi danışmanınız veya yatırım danışmanınızla görüşün.",
+    "Застосунок рахує за вашими припущеннями та спрощеними правилами. Це не податкова чи інвестиційна консультація. Зверніться до свого податкового або інвестиційного консультанта.",
+    "Η εφαρμογή υπολογίζει με τις παραδοχές σας και απλουστευμένους κανόνες. Δεν αποτελεί φορολογική ή επενδυτική συμβουλή. Απευθυνθείτε στον φορολογικό ή επενδυτικό σας σύμβουλο."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "Weitere Hilfe",
+    "Further help",
+    "Aide supplémentaire",
+    "Ulteriore aiuto",
+    "Más ayuda",
+    "Mais ajuda",
+    "Dalsza pomoc",
+    "Daha fazla yardım",
+    "Додаткова допомога",
+    "Περισσότερη βοήθεια"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Ausführliche Beschreibungen findest du im Handbuch (Info-Menü ⓘ › Handbuch). Bei Fragen erreichst du uns über www.start-up-assist.com.",
+    "You will find detailed descriptions in the manual (info menu ⓘ › Manual). If you have questions, you can reach us via www.start-up-assist.com.",
+    "Vous trouverez des descriptions détaillées dans le manuel (menu Infos ⓘ › Manuel). Pour toute question, contactez-nous via www.start-up-assist.com.",
+    "Descrizioni dettagliate si trovano nel manuale (menu Info ⓘ › Manuale). Per domande puoi contattarci tramite www.start-up-assist.com.",
+    "Encontrará descripciones detalladas en el manual (menú Información ⓘ › Manual). Si tiene preguntas, puede contactarnos en www.start-up-assist.com.",
+    "Encontra descrições detalhadas no manual (menu Informações ⓘ › Manual). Para questões, pode contactar-nos através de www.start-up-assist.com.",
+    "Szczegółowe opisy znajdziesz w podręczniku (menu Informacje ⓘ › Podręcznik). W razie pytań skontaktuj się z nami przez www.start-up-assist.com.",
+    "Ayrıntılı açıklamaları kullanım kılavuzunda bulabilirsiniz (Bilgi menüsü ⓘ › Kullanım kılavuzu). Sorularınız için bize www.start-up-assist.com üzerinden ulaşabilirsiniz.",
+    "Докладні описи ви знайдете в посібнику (меню Інформація ⓘ › Посібник). З питаннями звертайтеся до нас через www.start-up-assist.com.",
+    "Αναλυτικές περιγραφές θα βρείτε στο εγχειρίδιο (μενού Πληροφορίες ⓘ › Εγχειρίδιο). Για ερωτήσεις μπορείτε να επικοινωνήσετε μαζί μας μέσω www.start-up-assist.com."
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Viel Erfolg bei deiner Planung!\nDeine Finanzplanungsexperten\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "Good luck with your planning!\nYour financial planning experts\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "Bonne planification !\nVos experts en planification financière\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "Buona pianificazione!\nI tuoi esperti di pianificazione finanziaria\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "¡Mucho éxito con su planificación!\nSus expertos en planificación financiera\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "Bom planeamento!\nOs seus especialistas em planeamento financeiro\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "Powodzenia w planowaniu!\nTwoi eksperci od planowania finansowego\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "Planlamanızda başarılar!\nFinansal planlama uzmanlarınız\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "Успіхів у плануванні!\nВаші експерти з фінансового планування\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)",
+    "Καλή επιτυχία στον σχεδιασμό σας!\nΟι ειδικοί σας στον χρηματοοικονομικό σχεδιασμό\nReinhard Hahn & Holger Gasau\nStart-up-Assist HHR UG (haftungsbeschränkt)"
+   ]
+  }
+ ],
+ "bedingungen": [
+  {
+   "art": "h",
+   "t": [
+    "Nutzungsbedingungen für die App „HHR WealthPlanner“",
+    "Terms of use for the app “HHR WealthPlanner”",
+    "Conditions d'utilisation de l'application « HHR WealthPlanner »",
+    "Condizioni d'uso dell'app “HHR WealthPlanner”",
+    "Condiciones de uso de la app «HHR WealthPlanner»",
+    "Condições de utilização da app «HHR WealthPlanner»",
+    "Warunki korzystania z aplikacji „HHR WealthPlanner”",
+    "“HHR WealthPlanner” uygulaması kullanım koşulları",
+    "Умови використання застосунку «HHR WealthPlanner»",
+    "Όροι χρήσης της εφαρμογής «HHR WealthPlanner»"
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "1. Nutzung:",
+    "1. Use:",
+    "1. Utilisation :",
+    "1. Utilizzo:",
+    "1. Uso:",
+    "1. Utilização:",
+    "1. Korzystanie:",
+    "1. Kullanım:",
+    "1. Використання:",
+    "1. Χρήση:"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Die App wird kostenlos bereitgestellt. Sie erhalten ein nicht-exklusives, nicht übertragbares Recht, die App für persönliche Zwecke zu nutzen.",
+    "The app is provided free of charge. You receive a non-exclusive, non-transferable right to use the app for personal purposes.",
+    "L'application est mise à disposition gratuitement. Vous obtenez un droit non exclusif et non transférable d'utiliser l'application à des fins personnelles.",
+    "L'app è fornita gratuitamente. Ricevi un diritto non esclusivo e non trasferibile di utilizzare l'app per scopi personali.",
+    "La app se ofrece de forma gratuita. Usted recibe un derecho no exclusivo e intransferible de utilizar la app con fines personales.",
+    "A app é disponibilizada gratuitamente. Recebe um direito não exclusivo e intransmissível de utilizar a app para fins pessoais.",
+    "Aplikacja jest udostępniana bezpłatnie. Otrzymujesz niewyłączne, nieprzenoszalne prawo do korzystania z aplikacji do celów osobistych.",
+    "Uygulama ücretsiz olarak sunulur. Uygulamayı kişisel amaçlarla kullanmak için münhasır olmayan, devredilemez bir hak edinirsiniz.",
+    "Застосунок надається безкоштовно. Ви отримуєте невиключне право, яке не підлягає передачі, використовувати застосунок в особистих цілях.",
+    "Η εφαρμογή παρέχεται δωρεάν. Λαμβάνετε ένα μη αποκλειστικό, μη μεταβιβάσιμο δικαίωμα χρήσης της εφαρμογής για προσωπικούς σκοπούς."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "2. Eigentumsrecht:",
+    "2. Ownership:",
+    "2. Droit de propriété :",
+    "2. Diritto di proprietà:",
+    "2. Derecho de propiedad:",
+    "2. Direito de propriedade:",
+    "2. Prawo własności:",
+    "2. Mülkiyet hakkı:",
+    "2. Право власності:",
+    "2. Δικαίωμα κυριότητας:"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Die Start-up-Assist HHR UG (haftungsbeschränkt), nachfolgend als Anbieter bezeichnet, behält das Eigentumsrecht an der App. Sie dürfen die App nicht reproduzieren, verkaufen, verteilen oder anderweitig verwenden, außer wie in diesen Nutzungsbedingungen vorgesehen.",
+    "Start-up-Assist HHR UG (haftungsbeschränkt), hereinafter referred to as the provider, retains ownership of the app. You may not reproduce, sell, distribute or otherwise use the app except as provided in these terms of use.",
+    "Start-up-Assist HHR UG (haftungsbeschränkt), ci-après dénommée le fournisseur, conserve le droit de propriété sur l'application. Vous ne pouvez pas reproduire, vendre, distribuer ou utiliser autrement l'application, sauf dans les conditions prévues par les présentes conditions d'utilisation.",
+    "Start-up-Assist HHR UG (haftungsbeschränkt), di seguito denominata fornitore, mantiene il diritto di proprietà sull'app. Non puoi riprodurre, vendere, distribuire o utilizzare in altro modo l'app, salvo quanto previsto dalle presenti condizioni d'uso.",
+    "Start-up-Assist HHR UG (haftungsbeschränkt), en adelante el proveedor, conserva el derecho de propiedad sobre la app. Usted no puede reproducir, vender, distribuir ni utilizar de otro modo la app, salvo en lo previsto en estas condiciones de uso.",
+    "A Start-up-Assist HHR UG (haftungsbeschränkt), doravante designada fornecedor, mantém o direito de propriedade sobre a app. Não pode reproduzir, vender, distribuir ou utilizar de outra forma a app, exceto conforme previsto nestas condições de utilização.",
+    "Start-up-Assist HHR UG (haftungsbeschränkt), zwana dalej dostawcą, zachowuje prawo własności do aplikacji. Nie wolno powielać, sprzedawać, rozpowszechniać ani w inny sposób wykorzystywać aplikacji, z wyjątkiem przypadków przewidzianych w niniejszych warunkach korzystania.",
+    "Bundan sonra sağlayıcı olarak anılacak Start-up-Assist HHR UG (haftungsbeschränkt), uygulama üzerindeki mülkiyet hakkını saklı tutar. Uygulamayı bu kullanım koşullarında öngörülen durumlar dışında çoğaltamaz, satamaz, dağıtamaz veya başka şekilde kullanamazsınız.",
+    "Start-up-Assist HHR UG (haftungsbeschränkt), далі — постачальник, зберігає право власності на застосунок. Ви не можете відтворювати, продавати, поширювати чи іншим чином використовувати застосунок, окрім випадків, передбачених цими умовами використання.",
+    "Η Start-up-Assist HHR UG (haftungsbeschränkt), εφεξής ο πάροχος, διατηρεί το δικαίωμα κυριότητας της εφαρμογής. Δεν επιτρέπεται να αναπαράγετε, να πωλείτε, να διανέμετε ή να χρησιμοποιείτε με άλλον τρόπο την εφαρμογή, εκτός όπως προβλέπεται στους παρόντες όρους χρήσης."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "3. Nutzungseinschränkungen:",
+    "3. Restrictions on use:",
+    "3. Restrictions d'utilisation :",
+    "3. Limitazioni d'uso:",
+    "3. Restricciones de uso:",
+    "3. Restrições de utilização:",
+    "3. Ograniczenia korzystania:",
+    "3. Kullanım kısıtlamaları:",
+    "3. Обмеження використання:",
+    "3. Περιορισμοί χρήσης:"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Die App darf nicht für illegale, betrügerische oder unethische Zwecke verwendet werden. Sie dürfen die App nicht verändern und kein „Reverse Engineering“ vornehmen, um den Verkauf oder die Weitergabe als Ihr eigenes Produkt zu ermöglichen.",
+    "The app may not be used for illegal, fraudulent or unethical purposes. You may not modify the app or carry out “reverse engineering” in order to enable its sale or distribution as your own product.",
+    "L'application ne doit pas être utilisée à des fins illégales, frauduleuses ou contraires à l'éthique. Vous ne pouvez pas modifier l'application ni procéder à de la « rétro-ingénierie » afin de permettre sa vente ou sa diffusion comme votre propre produit.",
+    "L'app non può essere utilizzata per scopi illegali, fraudolenti o non etici. Non puoi modificare l'app né effettuare «reverse engineering» per consentirne la vendita o la distribuzione come tuo prodotto.",
+    "La app no puede utilizarse con fines ilegales, fraudulentos o poco éticos. Usted no puede modificar la app ni realizar «ingeniería inversa» para permitir su venta o distribución como producto propio.",
+    "A app não pode ser utilizada para fins ilegais, fraudulentos ou antiéticos. Não pode alterar a app nem efetuar «engenharia inversa» para permitir a sua venda ou distribuição como produto próprio.",
+    "Aplikacji nie wolno używać do celów niezgodnych z prawem, oszukańczych lub nieetycznych. Nie wolno modyfikować aplikacji ani stosować „inżynierii wstecznej” w celu umożliwienia jej sprzedaży lub przekazywania jako własnego produktu.",
+    "Uygulama yasa dışı, hileli veya etik olmayan amaçlarla kullanılamaz. Uygulamayı kendi ürününüz olarak satmak veya dağıtmak amacıyla değiştiremez ve “tersine mühendislik” uygulayamazsınız.",
+    "Застосунок не можна використовувати з незаконною, шахрайською чи неетичною метою. Ви не можете змінювати застосунок або здійснювати «зворотну розробку», щоб продавати чи поширювати його як власний продукт.",
+    "Η εφαρμογή δεν επιτρέπεται να χρησιμοποιείται για παράνομους, δόλιους ή ανήθικους σκοπούς. Δεν επιτρέπεται να τροποποιείτε την εφαρμογή ή να εφαρμόζετε «αντίστροφη μηχανική» ώστε να καταστεί δυνατή η πώληση ή η διάθεσή της ως δικό σας προϊόν."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "4. Keine Beratung, Garantie und Haftungsausschluss:",
+    "4. No advice, warranty and disclaimer:",
+    "4. Absence de conseil, de garantie et exclusion de responsabilité :",
+    "4. Nessuna consulenza, garanzia ed esclusione di responsabilità:",
+    "4. Sin asesoramiento, garantía y exención de responsabilidad:",
+    "4. Sem aconselhamento, garantia e exclusão de responsabilidade:",
+    "4. Brak doradztwa, gwarancji i wyłączenie odpowiedzialności:",
+    "4. Danışmanlık yok, garanti ve sorumluluk reddi:",
+    "4. Відсутність консультацій, гарантій і відмова від відповідальності:",
+    "4. Καμία συμβουλή, εγγύηση και αποποίηση ευθύνης:"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Die App ist ein Rechenwerkzeug. Sie ist keine Steuer-, Rechts- oder Anlageberatung und ersetzt diese nicht. Die Ergebnisse beruhen auf Ihren Annahmen und vereinfachten Rechenregeln; die tatsächliche Entwicklung kann erheblich abweichen. Historische Renditen sind keine Garantie für die Zukunft. Der Anbieter gewährleistet nicht, dass die App fehlerfrei oder für einen bestimmten Zweck geeignet ist. Die Nutzung erfolgt auf eigenes Risiko. Der Anbieter haftet nicht für direkte, indirekte oder Folgeschäden, die aus der Nutzung der App entstehen, soweit gesetzlich zulässig.",
+    "The app is a calculation tool. It is not tax, legal or investment advice and does not replace such advice. The results are based on your assumptions and simplified calculation rules; actual developments may differ considerably. Historical returns are no guarantee for the future. The provider does not warrant that the app is error-free or suitable for a particular purpose. Use is at your own risk. To the extent permitted by law, the provider is not liable for direct, indirect or consequential damages arising from the use of the app.",
+    "L'application est un outil de calcul. Elle ne constitue pas un conseil fiscal, juridique ou en placement et ne le remplace pas. Les résultats reposent sur vos hypothèses et sur des règles de calcul simplifiées ; l'évolution réelle peut différer considérablement. Les rendements historiques ne garantissent pas l'avenir. Le fournisseur ne garantit pas que l'application est exempte d'erreurs ou adaptée à un usage particulier. L'utilisation se fait à vos propres risques. Dans la mesure permise par la loi, le fournisseur n'est pas responsable des dommages directs, indirects ou consécutifs résultant de l'utilisation de l'application.",
+    "L'app è uno strumento di calcolo. Non costituisce consulenza fiscale, legale o d'investimento e non la sostituisce. I risultati si basano sulle tue ipotesi e su regole di calcolo semplificate; l'andamento effettivo può differire notevolmente. I rendimenti storici non sono garanzia per il futuro. Il fornitore non garantisce che l'app sia priva di errori o adatta a uno scopo specifico. L'utilizzo avviene a tuo rischio. Nei limiti consentiti dalla legge, il fornitore non risponde di danni diretti, indiretti o consequenziali derivanti dall'uso dell'app.",
+    "La app es una herramienta de cálculo. No constituye asesoramiento fiscal, jurídico ni de inversión y no lo sustituye. Los resultados se basan en sus supuestos y en reglas de cálculo simplificadas; la evolución real puede diferir considerablemente. Las rentabilidades históricas no garantizan el futuro. El proveedor no garantiza que la app esté libre de errores ni que sea adecuada para un fin determinado. El uso se realiza bajo su propio riesgo. En la medida en que lo permita la ley, el proveedor no responde de daños directos, indirectos o consecuentes derivados del uso de la app.",
+    "A app é uma ferramenta de cálculo. Não constitui aconselhamento fiscal, jurídico ou de investimento e não o substitui. Os resultados baseiam-se nos seus pressupostos e em regras de cálculo simplificadas; a evolução real pode ser consideravelmente diferente. As rendibilidades históricas não garantem o futuro. O fornecedor não garante que a app esteja isenta de erros ou seja adequada a um fim específico. A utilização é por sua conta e risco. Na medida permitida por lei, o fornecedor não é responsável por danos diretos, indiretos ou consequenciais resultantes da utilização da app.",
+    "Aplikacja jest narzędziem obliczeniowym. Nie stanowi doradztwa podatkowego, prawnego ani inwestycyjnego i go nie zastępuje. Wyniki opierają się na Twoich założeniach i uproszczonych zasadach obliczeń; rzeczywisty rozwój może znacznie się różnić. Historyczne stopy zwrotu nie gwarantują przyszłych wyników. Dostawca nie gwarantuje, że aplikacja jest wolna od błędów lub nadaje się do określonego celu. Korzystanie odbywa się na własne ryzyko. W zakresie dozwolonym przez prawo dostawca nie odpowiada za szkody bezpośrednie, pośrednie ani następcze wynikające z korzystania z aplikacji.",
+    "Uygulama bir hesaplama aracıdır. Vergi, hukuk veya yatırım danışmanlığı değildir ve bunların yerini tutmaz. Sonuçlar varsayımlarınıza ve basitleştirilmiş hesaplama kurallarına dayanır; gerçek gelişme önemli ölçüde farklı olabilir. Geçmiş getiriler gelecek için garanti değildir. Sağlayıcı, uygulamanın hatasız veya belirli bir amaca uygun olduğunu garanti etmez. Kullanım kendi sorumluluğunuzdadır. Sağlayıcı, yasaların izin verdiği ölçüde, uygulamanın kullanımından doğan doğrudan, dolaylı veya sonuç olarak ortaya çıkan zararlardan sorumlu değildir.",
+    "Застосунок є інструментом для розрахунків. Він не є податковою, юридичною чи інвестиційною консультацією і не замінює її. Результати ґрунтуються на ваших припущеннях і спрощених правилах розрахунку; фактичний розвиток може суттєво відрізнятися. Історична дохідність не гарантує майбутньої. Постачальник не гарантує, що застосунок не містить помилок або придатний для певної мети. Використання здійснюється на ваш власний ризик. У межах, дозволених законом, постачальник не несе відповідальності за прямі, непрямі чи опосередковані збитки, що виникли внаслідок використання застосунку.",
+    "Η εφαρμογή είναι εργαλείο υπολογισμού. Δεν αποτελεί φορολογική, νομική ή επενδυτική συμβουλή και δεν την αντικαθιστά. Τα αποτελέσματα βασίζονται στις παραδοχές σας και σε απλουστευμένους κανόνες υπολογισμού· η πραγματική εξέλιξη μπορεί να διαφέρει σημαντικά. Οι ιστορικές αποδόσεις δεν αποτελούν εγγύηση για το μέλλον. Ο πάροχος δεν εγγυάται ότι η εφαρμογή είναι χωρίς σφάλματα ή κατάλληλη για συγκεκριμένο σκοπό. Η χρήση γίνεται με δική σας ευθύνη. Στον βαθμό που επιτρέπει ο νόμος, ο πάροχος δεν ευθύνεται για άμεσες, έμμεσες ή αποθετικές ζημίες που προκύπτουν από τη χρήση της εφαρμογής."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "5. Daten:",
+    "5. Data:",
+    "5. Données :",
+    "5. Dati:",
+    "5. Datos:",
+    "5. Dados:",
+    "5. Dane:",
+    "5. Veriler:",
+    "5. Дані:",
+    "5. Δεδομένα:"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Ihre Eingaben werden nur auf Ihrem Gerät gespeichert. Die App verwendet keine Cookies und keine Tracker und überträgt keine Planungsdaten an den Anbieter oder Dritte.",
+    "Your entries are stored only on your device. The app uses no cookies and no trackers and does not transmit any planning data to the provider or third parties.",
+    "Vos saisies sont enregistrées uniquement sur votre appareil. L'application n'utilise ni cookies ni traceurs et ne transmet aucune donnée de planification au fournisseur ou à des tiers.",
+    "I tuoi dati vengono salvati solo sul tuo dispositivo. L'app non usa cookie né tracker e non trasmette dati di pianificazione al fornitore o a terzi.",
+    "Sus datos se guardan solo en su dispositivo. La app no utiliza cookies ni rastreadores y no transmite datos de planificación al proveedor ni a terceros.",
+    "Os seus dados são guardados apenas no seu dispositivo. A app não utiliza cookies nem rastreadores e não transmite dados de planeamento ao fornecedor nem a terceiros.",
+    "Twoje dane są zapisywane tylko na Twoim urządzeniu. Aplikacja nie używa plików cookie ani trackerów i nie przekazuje danych planu dostawcy ani osobom trzecim.",
+    "Girdileriniz yalnızca cihazınızda saklanır. Uygulama çerez veya izleyici kullanmaz ve planlama verilerini sağlayıcıya ya da üçüncü taraflara iletmez.",
+    "Ваші дані зберігаються лише на вашому пристрої. Застосунок не використовує файли cookie і трекери та не передає дані планування постачальнику чи третім особам.",
+    "Οι καταχωρίσεις σας αποθηκεύονται μόνο στη συσκευή σας. Η εφαρμογή δεν χρησιμοποιεί cookies ούτε trackers και δεν διαβιβάζει δεδομένα σχεδιασμού στον πάροχο ή σε τρίτους."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "6. Support und Aktualisierungen:",
+    "6. Support and updates:",
+    "6. Assistance et mises à jour :",
+    "6. Supporto e aggiornamenti:",
+    "6. Soporte y actualizaciones:",
+    "6. Suporte e atualizações:",
+    "6. Wsparcie i aktualizacje:",
+    "6. Destek ve güncellemeler:",
+    "6. Підтримка та оновлення:",
+    "6. Υποστήριξη και ενημερώσεις:"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Der Anbieter kann nach eigenem Ermessen Support oder Aktualisierungen für die App anbieten, ist dazu jedoch nicht verpflichtet.",
+    "The provider may, at its own discretion, offer support or updates for the app, but is not obliged to do so.",
+    "Le fournisseur peut, à sa seule discrétion, proposer une assistance ou des mises à jour pour l'application, sans toutefois y être tenu.",
+    "Il fornitore può, a propria discrezione, offrire supporto o aggiornamenti per l'app, ma non è obbligato a farlo.",
+    "El proveedor puede, a su discreción, ofrecer soporte o actualizaciones para la app, pero no está obligado a ello.",
+    "O fornecedor pode, a seu critério, oferecer suporte ou atualizações para a app, mas não está obrigado a fazê-lo.",
+    "Dostawca może według własnego uznania oferować wsparcie lub aktualizacje aplikacji, ale nie jest do tego zobowiązany.",
+    "Sağlayıcı kendi takdirine bağlı olarak uygulama için destek veya güncelleme sunabilir, ancak bununla yükümlü değildir.",
+    "Постачальник може на власний розсуд надавати підтримку чи оновлення застосунку, але не зобов'язаний цього робити.",
+    "Ο πάροχος μπορεί, κατά την κρίση του, να προσφέρει υποστήριξη ή ενημερώσεις για την εφαρμογή, χωρίς όμως να υποχρεούται."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "7. Änderungen an den Nutzungsbedingungen:",
+    "7. Changes to the terms of use:",
+    "7. Modifications des conditions d'utilisation :",
+    "7. Modifiche alle condizioni d'uso:",
+    "7. Cambios en las condiciones de uso:",
+    "7. Alterações às condições de utilização:",
+    "7. Zmiany warunków korzystania:",
+    "7. Kullanım koşullarında değişiklikler:",
+    "7. Зміни умов використання:",
+    "7. Αλλαγές στους όρους χρήσης:"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Der Anbieter behält sich das Recht vor, diese Nutzungsbedingungen zu ändern. Geänderte Bedingungen werden beim nächsten Start der App zur Zustimmung angezeigt.",
+    "The provider reserves the right to change these terms of use. Changed terms will be shown for consent the next time the app is started.",
+    "Le fournisseur se réserve le droit de modifier les présentes conditions d'utilisation. Les conditions modifiées seront présentées pour acceptation au prochain démarrage de l'application.",
+    "Il fornitore si riserva il diritto di modificare le presenti condizioni d'uso. Le condizioni modificate verranno mostrate per l'accettazione al successivo avvio dell'app.",
+    "El proveedor se reserva el derecho de modificar estas condiciones de uso. Las condiciones modificadas se mostrarán para su aceptación al iniciar de nuevo la app.",
+    "O fornecedor reserva-se o direito de alterar estas condições de utilização. As condições alteradas serão apresentadas para aceitação no próximo arranque da app.",
+    "Dostawca zastrzega sobie prawo do zmiany niniejszych warunków korzystania. Zmienione warunki zostaną wyświetlone do akceptacji przy następnym uruchomieniu aplikacji.",
+    "Sağlayıcı bu kullanım koşullarını değiştirme hakkını saklı tutar. Değiştirilen koşullar, uygulamanın bir sonraki açılışında onay için gösterilir.",
+    "Постачальник залишає за собою право змінювати ці умови використання. Змінені умови буде показано для згоди під час наступного запуску застосунку.",
+    "Ο πάροχος διατηρεί το δικαίωμα να τροποποιεί τους παρόντες όρους χρήσης. Οι τροποποιημένοι όροι θα εμφανιστούν για αποδοχή στην επόμενη εκκίνηση της εφαρμογής."
+   ]
+  },
+  {
+   "art": "h",
+   "t": [
+    "8. Anwendbares Recht:",
+    "8. Applicable law:",
+    "8. Droit applicable :",
+    "8. Legge applicabile:",
+    "8. Ley aplicable:",
+    "8. Lei aplicável:",
+    "8. Prawo właściwe:",
+    "8. Uygulanacak hukuk:",
+    "8. Застосовне право:",
+    "8. Εφαρμοστέο δίκαιο:"
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Diese Nutzungsbedingungen unterliegen den Gesetzen Deutschlands.",
+    "These terms of use are governed by the laws of Germany.",
+    "Les présentes conditions d'utilisation sont régies par le droit allemand.",
+    "Le presenti condizioni d'uso sono disciplinate dalla legge tedesca.",
+    "Estas condiciones de uso se rigen por las leyes de Alemania.",
+    "Estas condições de utilização regem-se pela lei alemã.",
+    "Niniejsze warunki korzystania podlegają prawu niemieckiemu.",
+    "Bu kullanım koşulları Almanya yasalarına tabidir.",
+    "Ці умови використання регулюються законодавством Німеччини.",
+    "Οι παρόντες όροι χρήσης διέπονται από το δίκαιο της Γερμανίας."
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Mit der Nutzung dieser App erklären Sie sich mit den oben genannten Nutzungsbedingungen einverstanden.",
+    "By using this app, you agree to the above terms of use.",
+    "En utilisant cette application, vous acceptez les conditions d'utilisation ci-dessus.",
+    "Utilizzando questa app accetti le condizioni d'uso sopra indicate.",
+    "Al utilizar esta app, acepta las condiciones de uso anteriores.",
+    "Ao utilizar esta app, aceita as condições de utilização acima indicadas.",
+    "Korzystając z tej aplikacji, akceptujesz powyższe warunki korzystania.",
+    "Bu uygulamayı kullanarak yukarıdaki kullanım koşullarını kabul etmiş olursunuz.",
+    "Користуючись цим застосунком, ви погоджуєтеся з наведеними вище умовами використання.",
+    "Χρησιμοποιώντας αυτή την εφαρμογή, αποδέχεστε τους παραπάνω όρους χρήσης."
+   ]
+  },
+  {
+   "art": "p",
+   "t": [
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)",
+    "Start-up-Assist HHR UG (haftungsbeschränkt)"
+   ]
+  }
+ ],
+ "zustimmung": [
+  "Bitte lies die Nutzungsbedingungen. Mit „Zustimmen“ akzeptierst du die Bedingungen einschließlich des Haftungsausschlusses.",
+  "Please read the terms of use. By selecting “Agree” you accept the terms, including the disclaimer.",
+  "Veuillez lire les conditions d'utilisation. En choisissant « Accepter », vous acceptez les conditions, y compris l'exclusion de responsabilité.",
+  "Leggi le condizioni d'uso. Con «Accetto» accetti le condizioni, inclusa l'esclusione di responsabilità.",
+  "Lea las condiciones de uso. Al pulsar «Aceptar» acepta las condiciones, incluida la exención de responsabilidad.",
+  "Leia as condições de utilização. Ao selecionar «Aceitar», aceita as condições, incluindo a exclusão de responsabilidade.",
+  "Przeczytaj warunki korzystania. Wybierając „Akceptuję”, akceptujesz warunki wraz z wyłączeniem odpowiedzialności.",
+  "Lütfen kullanım koşullarını okuyun. “Kabul ediyorum” seçeneğiyle sorumluluk reddi dahil koşulları kabul etmiş olursunuz.",
+  "Прочитайте умови використання. Натиснувши «Погоджуюся», ви приймаєте умови, включно з відмовою від відповідальності.",
+  "Διαβάστε τους όρους χρήσης. Επιλέγοντας «Αποδέχομαι» αποδέχεστε τους όρους, συμπεριλαμβανομένης της αποποίησης ευθύνης."
+ ]
+}
