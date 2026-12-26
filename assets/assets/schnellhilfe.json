@@ -1,0 +1,2013 @@
+{
+ "stand": "26.12.2026",
+ "gruppen": [
+  {
+   "titel": {
+    "de": "Loslegen",
+    "en": "Getting started",
+    "fr": "Premiers pas",
+    "it": "Per iniziare",
+    "es": "Primeros pasos",
+    "pt": "Primeiros passos",
+    "pl": "Pierwsze kroki",
+    "tr": "Başlarken",
+    "uk": "Перші кроки",
+    "el": "Πρώτα βήματα"
+   },
+   "themen": [
+    {
+     "key": "musterplan",
+     "slug": "sample-plan",
+     "de": {
+      "titel": "Musterplan ausprobieren",
+      "kurz": "Ohne eigene Zahlen sehen, was die App kann",
+      "meta": [
+       "**Wo:** Startseite",
+       "**Dauer:** 5 Minuten"
+      ],
+      "ziel": "Du lädst eine fertig ausgefüllte Planung und siehst, wie die App rechnet, bevor du eigene Zahlen einträgst.",
+      "schritte": [
+       "Tippe auf der Startseite auf **Musterplan zum Ausprobieren laden**.",
+       "Wähle **Tim** (gesetzlich versichert, der einfache Einstieg) oder **Jonas** (privat versichert).",
+       "Sieh dir den **Überblick** an: Ganz oben steht die Sparrate, darunter, wie sie entsteht.",
+       "Ändere eine Zahl, zum Beispiel unter **Bedarf im Ruhestand**, und beobachte die Sparrate."
+      ],
+      "gut": [
+       "Der Musterplan ist eine normale Planung. Du kannst ihn ändern, kopieren oder löschen.",
+       "Beide Beispiele rechnen mit Rente, Steuer und Krankenversicherung in Deutschland."
+      ]
+     },
+     "en": {
+      "titel": "Try a sample plan",
+      "kurz": "See what the app can do without your own figures",
+      "meta": [
+       "**Where:** Start page",
+       "**Time:** 5 minutes"
+      ],
+      "ziel": "You load a completed plan and see how the app calculates before you enter your own figures.",
+      "schritte": [
+       "On the start page, tap **Load sample plan to try out**.",
+       "Choose **Tim** (statutory health insurance, the easy way to start) or **Jonas** (private health insurance).",
+       "Look at the **Overview**: the savings amount is at the top, and below it you see how it is calculated.",
+       "Change a figure, for example under **Needs in retirement**, and watch the savings amount."
+      ],
+      "gut": [
+       "The sample plan is a normal plan. You can change, copy or delete it.",
+       "Both examples use the pension, tax and health insurance rules of Germany."
+      ]
+     },
+     "fr": {
+      "titel": "Essayer une planification exemple",
+      "kurz": "Découvrir l'application sans vos propres chiffres",
+      "meta": [
+       "**Où :** Page d'accueil",
+       "**Durée :** 5 minutes"
+      ],
+      "ziel": "Vous chargez une planification déjà remplie et voyez comment l'application calcule avant de saisir vos propres chiffres.",
+      "schritte": [
+       "Sur la page d'accueil, touchez **Charger la planification exemple pour essayer**.",
+       "Choisissez **Tim** (assurance maladie légale, idéal pour débuter) ou **Jonas** (assurance maladie privée).",
+       "Regardez **Vue d'ensemble** : l'épargne mensuelle figure tout en haut, son calcul en dessous.",
+       "Modifiez un chiffre, par exemple sous **Besoins à la retraite**, et observez l'épargne mensuelle."
+      ],
+      "gut": [
+       "La planification exemple est une planification normale. Vous pouvez la modifier, la copier ou la supprimer.",
+       "Les deux exemples s'appuient sur la retraite, l'impôt et l'assurance maladie en Allemagne."
+      ]
+     },
+     "it": {
+      "titel": "Provare una pianificazione di esempio",
+      "kurz": "Scoprire l'app senza i tuoi dati",
+      "meta": [
+       "**Dove:** Pagina iniziale",
+       "**Durata:** 5 minuti"
+      ],
+      "ziel": "Carichi una pianificazione già compilata e vedi come calcola l'app, prima di inserire i tuoi dati.",
+      "schritte": [
+       "Nella pagina iniziale tocca **Carica la pianificazione di esempio per provare**.",
+       "Scegli **Tim** (assicurazione sanitaria pubblica, ideale per iniziare) o **Jonas** (assicurazione sanitaria privata).",
+       "Guarda **Panoramica**: in alto trovi il risparmio mensile, sotto come si forma.",
+       "Modifica un valore, per esempio in **Fabbisogno in pensione**, e osserva il risparmio mensile."
+      ],
+      "gut": [
+       "La pianificazione di esempio è una pianificazione normale. Puoi modificarla, copiarla o eliminarla.",
+       "Entrambi gli esempi si basano su pensione, imposte e assicurazione sanitaria in Germania."
+      ]
+     },
+     "es": {
+      "titel": "Probar una planificación de ejemplo",
+      "kurz": "Ver qué puede hacer la app sin datos propios",
+      "meta": [
+       "**Dónde:** Página de inicio",
+       "**Duración:** 5 minutos"
+      ],
+      "ziel": "Carga una planificación ya rellenada y ve cómo calcula la app antes de introducir sus propios datos.",
+      "schritte": [
+       "En la página de inicio, toque **Cargar planificación de ejemplo para probar**.",
+       "Elija **Tim** (seguro médico público, ideal para empezar) o **Jonas** (seguro médico privado).",
+       "Mire **Resumen**: arriba está el ahorro mensual y debajo, cómo se calcula.",
+       "Cambie un dato, por ejemplo en **Necesidades en la jubilación**, y observe el ahorro mensual."
+      ],
+      "gut": [
+       "La planificación de ejemplo es una planificación normal. Puede cambiarla, copiarla o eliminarla.",
+       "Ambos ejemplos se basan en la pensión, los impuestos y el seguro médico de Alemania."
+      ]
+     },
+     "pt": {
+      "titel": "Experimentar um planeamento de exemplo",
+      "kurz": "Ver o que a aplicação faz sem os seus dados",
+      "meta": [
+       "**Onde:** Página inicial",
+       "**Duração:** 5 minutos"
+      ],
+      "ziel": "Carrega um planeamento já preenchido e vê como a aplicação calcula, antes de introduzir os seus próprios dados.",
+      "schritte": [
+       "Na página inicial, toque em **Carregar planeamento de exemplo para experimentar**.",
+       "Escolha **Tim** (seguro de saúde público, ideal para começar) ou **Jonas** (seguro de saúde privado).",
+       "Veja **Visão geral**: em cima está a poupança mensal e, por baixo, como é calculada.",
+       "Altere um valor, por exemplo em **Necessidades na reforma**, e observe a poupança mensal."
+      ],
+      "gut": [
+       "O planeamento de exemplo é um planeamento normal. Pode alterá-lo, copiá-lo ou eliminá-lo.",
+       "Ambos os exemplos usam a pensão, os impostos e o seguro de saúde da Alemanha."
+      ]
+     },
+     "pl": {
+      "titel": "Wypróbuj plan przykładowy",
+      "kurz": "Zobacz, co potrafi aplikacja, bez własnych danych",
+      "meta": [
+       "**Gdzie:** Strona startowa",
+       "**Czas:** 5 minut"
+      ],
+      "ziel": "Wczytujesz wypełniony plan i widzisz, jak liczy aplikacja, zanim wpiszesz własne dane.",
+      "schritte": [
+       "Na stronie startowej dotknij **Wczytaj plan przykładowy do wypróbowania**.",
+       "Wybierz **Tim** (publiczne ubezpieczenie zdrowotne, łatwy początek) lub **Jonas** (prywatne ubezpieczenie zdrowotne).",
+       "Otwórz **Przegląd**: na górze jest miesięczna kwota oszczędności, a pod nią sposób jej wyliczenia.",
+       "Zmień jedną wartość, na przykład w **Potrzeby na emeryturze**, i obserwuj kwotę oszczędności."
+      ],
+      "gut": [
+       "Plan przykładowy to zwykły plan. Możesz go zmienić, skopiować lub usunąć.",
+       "Oba przykłady opierają się na emeryturze, podatku i ubezpieczeniu zdrowotnym w Niemczech."
+      ]
+     },
+     "tr": {
+      "titel": "Örnek planı deneyin",
+      "kurz": "Uygulamanın neler yapabildiğini kendi verileriniz olmadan görün",
+      "meta": [
+       "**Nerede:** Başlangıç sayfası",
+       "**Süre:** 5 dakika"
+      ],
+      "ziel": "Kendi rakamlarınızı girmeden önce hazır doldurulmuş bir plan yükler ve uygulamanın nasıl hesapladığını görürsünüz.",
+      "schritte": [
+       "Başlangıç sayfasında **Denemek için örnek planı yükle** öğesine dokunun.",
+       "**Tim** (yasal sağlık sigortalı, kolay başlangıç) veya **Jonas** (özel sağlık sigortalı) seçeneğini belirleyin.",
+       "**Genel bakış** sayfasına bakın: En üstte aylık birikim tutarı, altında nasıl hesaplandığı yer alır.",
+       "Bir rakamı değiştirin, örneğin **Emeklilikte ihtiyaç** altında, ve birikim tutarını izleyin."
+      ],
+      "gut": [
+       "Örnek plan normal bir plandır. Değiştirebilir, kopyalayabilir veya silebilirsiniz.",
+       "Her iki örnek de Almanya'daki emeklilik, vergi ve sağlık sigortası kurallarını kullanır."
+      ]
+     },
+     "uk": {
+      "titel": "Спробувати зразковий план",
+      "kurz": "Побачити можливості застосунку без власних даних",
+      "meta": [
+       "**Де:** Стартова сторінка",
+       "**Тривалість:** 5 хвилин"
+      ],
+      "ziel": "Ви завантажуєте заповнений план і бачите, як рахує застосунок, перш ніж вводити власні дані.",
+      "schritte": [
+       "На стартовій сторінці торкніться **Завантажити зразковий план для спроби**.",
+       "Виберіть **Tim** (державне медичне страхування, легкий початок) або **Jonas** (приватне медичне страхування).",
+       "Перегляньте **Огляд**: угорі вказано щомісячну суму заощаджень, а нижче – як вона виникає.",
+       "Змініть одне значення, наприклад у розділі **Потреби на пенсії**, і стежте за сумою заощаджень."
+      ],
+      "gut": [
+       "Зразковий план – це звичайний план. Ви можете його змінити, скопіювати або видалити.",
+       "Обидва приклади враховують пенсію, податок і медичне страхування в Німеччині."
+      ]
+     },
+     "el": {
+      "titel": "Δοκιμάστε ένα δείγμα σχεδίου",
+      "kurz": "Δείτε τι κάνει η εφαρμογή χωρίς δικά σας στοιχεία",
+      "meta": [
+       "**Πού:** Αρχική σελίδα",
+       "**Διάρκεια:** 5 λεπτά"
+      ],
+      "ziel": "Φορτώνετε ένα συμπληρωμένο σχέδιο και βλέπετε πώς υπολογίζει η εφαρμογή, πριν εισαγάγετε δικά σας στοιχεία.",
+      "schritte": [
+       "Στην αρχική σελίδα πατήστε **Φόρτωση δείγματος σχεδίου για δοκιμή**.",
+       "Επιλέξτε **Tim** (δημόσια ασφάλιση υγείας, εύκολη αρχή) ή **Jonas** (ιδιωτική ασφάλιση υγείας).",
+       "Δείτε **Επισκόπηση**: επάνω βρίσκεται η μηνιαία αποταμίευση και από κάτω πώς προκύπτει.",
+       "Αλλάξτε έναν αριθμό, για παράδειγμα στο **Ανάγκες στη σύνταξη**, και παρακολουθήστε τη μηνιαία αποταμίευση."
+      ],
+      "gut": [
+       "Το δείγμα είναι ένα κανονικό σχέδιο. Μπορείτε να το αλλάξετε, να το αντιγράψετε ή να το διαγράψετε.",
+       "Και τα δύο παραδείγματα βασίζονται στη σύνταξη, τον φόρο και την ασφάλιση υγείας της Γερμανίας."
+      ]
+     }
+    },
+    {
+     "key": "planung-anlegen",
+     "slug": "new-plan",
+     "de": {
+      "titel": "Eigene Planung anlegen",
+      "kurz": "In fünf Schritten zur Sparrate",
+      "meta": [
+       "**Wo:** Startseite › **Neue Planung**",
+       "**Dauer:** 15 Minuten"
+      ],
+      "ziel": "Du legst deine eigene Planung an und füllst sie Schritt für Schritt aus.",
+      "schritte": [
+       "Tippe auf der Startseite auf **Neue Planung** und gib ihr einen Namen.",
+       "Trage unter **Bedarf im Ruhestand** ein, wie viel Geld du im Monat brauchst, in heutigem Geld.",
+       "Trage unter **Einkünfte im Ruhestand** deine Renten ein.",
+       "Lege unter **Rentenbeginn und Ruhestand** fest, wann die Rente beginnt und wie lange das Geld reichen soll.",
+       "Trage unter **Vorhandenes Vermögen** ein, was du schon hast. Das Ergebnis steht im **Überblick**."
+      ],
+      "gut": [
+       "Die App speichert jede Eingabe sofort auf deinem Gerät.",
+       "Mit dem Pfeil **Rückgängig** oben nimmst du die letzte Änderung zurück."
+      ]
+     },
+     "en": {
+      "titel": "Create your own plan",
+      "kurz": "Five steps to your savings amount",
+      "meta": [
+       "**Where:** Start page › **New plan**",
+       "**Time:** 15 minutes"
+      ],
+      "ziel": "You create your own plan and fill it in step by step.",
+      "schritte": [
+       "On the start page, tap **New plan** and give it a name.",
+       "Under **Needs in retirement**, enter how much money you need per month, in today's money.",
+       "Under **Income in retirement**, enter your pensions.",
+       "Under **Retirement start and retirement**, set when retirement starts and how long the money should last.",
+       "Under **Existing assets**, enter what you already have. The result is in the **Overview**."
+      ],
+      "gut": [
+       "The app saves every entry on your device immediately.",
+       "The **Undo** arrow at the top reverses your last change."
+      ]
+     },
+     "fr": {
+      "titel": "Créer votre propre planification",
+      "kurz": "Cinq étapes jusqu'à l'épargne mensuelle",
+      "meta": [
+       "**Où :** Page d'accueil › **Nouvelle planification**",
+       "**Durée :** 15 minutes"
+      ],
+      "ziel": "Vous créez votre propre planification et la remplissez étape par étape.",
+      "schritte": [
+       "Sur la page d'accueil, touchez **Nouvelle planification** et donnez-lui un nom.",
+       "Sous **Besoins à la retraite**, indiquez la somme dont vous avez besoin par mois, en valeur actuelle.",
+       "Sous **Revenus à la retraite**, saisissez vos retraites.",
+       "Sous **Départ et retraite**, fixez le début de la retraite et la durée pendant laquelle l'argent doit suffire.",
+       "Sous **Patrimoine existant**, saisissez ce que vous possédez déjà. Le résultat figure sous **Vue d'ensemble**."
+      ],
+      "gut": [
+       "L'application enregistre immédiatement chaque saisie sur votre appareil.",
+       "La flèche **Annuler** en haut annule la dernière modification."
+      ]
+     },
+     "it": {
+      "titel": "Creare la tua pianificazione",
+      "kurz": "Cinque passi fino al risparmio mensile",
+      "meta": [
+       "**Dove:** Pagina iniziale › **Nuova pianificazione**",
+       "**Durata:** 15 minuti"
+      ],
+      "ziel": "Crei la tua pianificazione e la compili passo dopo passo.",
+      "schritte": [
+       "Nella pagina iniziale tocca **Nuova pianificazione** e assegna un nome.",
+       "In **Fabbisogno in pensione** inserisci quanto denaro ti serve al mese, in valori attuali.",
+       "In **Redditi in pensione** inserisci le tue pensioni.",
+       "In **Inizio e durata della pensione** stabilisci quando inizia la pensione e per quanto tempo deve bastare il denaro.",
+       "In **Patrimonio esistente** inserisci ciò che hai già. Il risultato è in **Panoramica**."
+      ],
+      "gut": [
+       "L'app salva subito ogni inserimento sul tuo dispositivo.",
+       "La freccia **Annulla** in alto annulla l'ultima modifica."
+      ]
+     },
+     "es": {
+      "titel": "Crear su propia planificación",
+      "kurz": "Cinco pasos hasta el ahorro mensual",
+      "meta": [
+       "**Dónde:** Página de inicio › **Nueva planificación**",
+       "**Duración:** 15 minutos"
+      ],
+      "ziel": "Crea su propia planificación y la rellena paso a paso.",
+      "schritte": [
+       "En la página de inicio, toque **Nueva planificación** y póngale un nombre.",
+       "En **Necesidades en la jubilación**, indique cuánto dinero necesita al mes, en valor actual.",
+       "En **Ingresos en la jubilación**, introduzca sus pensiones.",
+       "En **Inicio y periodo de jubilación**, fije cuándo empieza la jubilación y cuánto tiempo debe durar el dinero.",
+       "En **Patrimonio existente**, introduzca lo que ya tiene. El resultado está en **Resumen**."
+      ],
+      "gut": [
+       "La app guarda cada dato de inmediato en su dispositivo.",
+       "La flecha **Deshacer** de arriba anula el último cambio."
+      ]
+     },
+     "pt": {
+      "titel": "Criar o seu próprio planeamento",
+      "kurz": "Cinco passos até à poupança mensal",
+      "meta": [
+       "**Onde:** Página inicial › **Novo planeamento**",
+       "**Duração:** 15 minutos"
+      ],
+      "ziel": "Cria o seu próprio planeamento e preenche-o passo a passo.",
+      "schritte": [
+       "Na página inicial, toque em **Novo planeamento** e dê-lhe um nome.",
+       "Em **Necessidades na reforma**, indique de quanto dinheiro precisa por mês, em valores atuais.",
+       "Em **Rendimentos na reforma**, introduza as suas pensões.",
+       "Em **Início e período de reforma**, defina quando começa a reforma e quanto tempo o dinheiro deve durar.",
+       "Em **Património existente**, introduza o que já tem. O resultado está em **Visão geral**."
+      ],
+      "gut": [
+       "A aplicação guarda cada dado imediatamente no seu dispositivo.",
+       "A seta **Anular**, em cima, anula a última alteração."
+      ]
+     },
+     "pl": {
+      "titel": "Utwórz własny plan",
+      "kurz": "Pięć kroków do kwoty oszczędności",
+      "meta": [
+       "**Gdzie:** Strona startowa › **Nowy plan**",
+       "**Czas:** 15 minut"
+      ],
+      "ziel": "Tworzysz własny plan i wypełniasz go krok po kroku.",
+      "schritte": [
+       "Na stronie startowej dotknij **Nowy plan** i nadaj planowi nazwę.",
+       "W **Potrzeby na emeryturze** wpisz, ile pieniędzy potrzebujesz miesięcznie, w dzisiejszych pieniądzach.",
+       "W **Dochody na emeryturze** wpisz swoje emerytury.",
+       "W **Początek i okres emerytury** ustal, kiedy zaczyna się emerytura i na jak długo mają wystarczyć pieniądze.",
+       "W **Istniejący majątek** wpisz to, co już masz. Wynik znajdziesz w **Przegląd**."
+      ],
+      "gut": [
+       "Aplikacja od razu zapisuje każdą zmianę na Twoim urządzeniu.",
+       "Strzałka **Cofnij** na górze cofa ostatnią zmianę."
+      ]
+     },
+     "tr": {
+      "titel": "Kendi planınızı oluşturun",
+      "kurz": "Beş adımda birikim tutarına",
+      "meta": [
+       "**Nerede:** Başlangıç sayfası › **Yeni plan**",
+       "**Süre:** 15 dakika"
+      ],
+      "ziel": "Kendi planınızı oluşturur ve adım adım doldurursunuz.",
+      "schritte": [
+       "Başlangıç sayfasında **Yeni plan** öğesine dokunun ve plana bir ad verin.",
+       "**Emeklilikte ihtiyaç** altında ayda ne kadar paraya ihtiyacınız olduğunu bugünkü değerle girin.",
+       "**Emeklilikte gelirler** altında emekli maaşlarınızı girin.",
+       "**Emeklilik başlangıcı ve emeklilik** altında emekliliğin ne zaman başlayacağını ve paranın ne kadar süre yetmesi gerektiğini belirleyin.",
+       "**Mevcut varlıklar** altında şu an sahip olduklarınızı girin. Sonuç **Genel bakış** sayfasındadır."
+      ],
+      "gut": [
+       "Uygulama her girişi hemen cihazınıza kaydeder.",
+       "Üstteki **Geri al** oku son değişikliği geri alır."
+      ]
+     },
+     "uk": {
+      "titel": "Створити власний план",
+      "kurz": "П'ять кроків до суми заощаджень",
+      "meta": [
+       "**Де:** Стартова сторінка › **Новий план**",
+       "**Тривалість:** 15 хвилин"
+      ],
+      "ziel": "Ви створюєте власний план і заповнюєте його крок за кроком.",
+      "schritte": [
+       "На стартовій сторінці торкніться **Новий план** і дайте плану назву.",
+       "У розділі **Потреби на пенсії** вкажіть, скільки грошей вам потрібно на місяць у сьогоднішніх цінах.",
+       "У розділі **Доходи на пенсії** введіть свої пенсії.",
+       "У розділі **Початок і період пенсії** визначте, коли починається пенсія і на який час мають вистачити гроші.",
+       "У розділі **Наявний капітал** введіть те, що ви вже маєте. Результат дивіться в розділі **Огляд**."
+      ],
+      "gut": [
+       "Застосунок одразу зберігає кожне введення на вашому пристрої.",
+       "Стрілка **Скасувати** угорі скасовує останню зміну."
+      ]
+     },
+     "el": {
+      "titel": "Δημιουργήστε το δικό σας σχέδιο",
+      "kurz": "Πέντε βήματα έως τη μηνιαία αποταμίευση",
+      "meta": [
+       "**Πού:** Αρχική σελίδα › **Νέο σχέδιο**",
+       "**Διάρκεια:** 15 λεπτά"
+      ],
+      "ziel": "Δημιουργείτε το δικό σας σχέδιο και το συμπληρώνετε βήμα βήμα.",
+      "schritte": [
+       "Στην αρχική σελίδα πατήστε **Νέο σχέδιο** και δώστε ένα όνομα.",
+       "Στο **Ανάγκες στη σύνταξη** γράψτε πόσα χρήματα χρειάζεστε τον μήνα, σε σημερινές τιμές.",
+       "Στο **Εισοδήματα στη σύνταξη** γράψτε τις συντάξεις σας.",
+       "Στο **Έναρξη και περίοδος σύνταξης** ορίστε πότε αρχίζει η σύνταξη και για πόσο καιρό πρέπει να επαρκούν τα χρήματα.",
+       "Στο **Υφιστάμενη περιουσία** γράψτε όσα έχετε ήδη. Το αποτέλεσμα βρίσκεται στο **Επισκόπηση**."
+      ],
+      "gut": [
+       "Η εφαρμογή αποθηκεύει αμέσως κάθε στοιχείο στη συσκευή σας.",
+       "Το βέλος **Αναίρεση** επάνω αναιρεί την τελευταία αλλαγή."
+      ]
+     }
+    },
+    {
+     "key": "sichern",
+     "slug": "backup",
+     "de": {
+      "titel": "Planung sichern und mitnehmen",
+      "kurz": "Als Datei speichern, auf einem anderen Gerät laden",
+      "meta": [
+       "**Wo:** **Bericht und Sichern**",
+       "**Dauer:** 2 Minuten"
+      ],
+      "ziel": "Deine Planung liegt nur auf deinem Gerät. Als Datei kannst du sie aufbewahren oder auf ein anderes Gerät mitnehmen.",
+      "schritte": [
+       "Öffne die Planung und wähle **Bericht und Sichern**.",
+       "Tippe auf **Als Datei sichern** und speichere die Datei.",
+       "Übertrage die Datei auf das andere Gerät, zum Beispiel per USB-Stick oder E-Mail.",
+       "Tippe dort auf der Startseite auf **Gesicherte Planung laden** und wähle die Datei."
+      ],
+      "gut": [
+       "Wenn du die Browserdaten löschst, sind auch deine Planungen weg. Sichere sie deshalb regelmäßig.",
+       "Die Datei enthält deine Zahlen lesbar. Gib sie nur an Menschen weiter, denen du vertraust."
+      ]
+     },
+     "en": {
+      "titel": "Back up your plan and take it with you",
+      "kurz": "Save as a file, load on another device",
+      "meta": [
+       "**Where:** **Report and backup**",
+       "**Time:** 2 minutes"
+      ],
+      "ziel": "Your plan is stored only on your device. As a file, you can keep it safe or move it to another device.",
+      "schritte": [
+       "Open the plan and choose **Report and backup**.",
+       "Tap **Save as file** and save the file.",
+       "Transfer the file to the other device, for example by USB stick or email.",
+       "There, tap **Load saved plan** on the start page and choose the file."
+      ],
+      "gut": [
+       "If you clear your browser data, your plans are gone too. So back them up regularly.",
+       "The file contains your figures in readable form. Only share it with people you trust."
+      ]
+     },
+     "fr": {
+      "titel": "Sauvegarder et emporter la planification",
+      "kurz": "Enregistrer un fichier, le charger sur un autre appareil",
+      "meta": [
+       "**Où :** **Rapport et sauvegarde**",
+       "**Durée :** 2 minutes"
+      ],
+      "ziel": "Votre planification se trouve uniquement sur votre appareil. Sous forme de fichier, vous pouvez la conserver ou la transférer.",
+      "schritte": [
+       "Ouvrez la planification et choisissez **Rapport et sauvegarde**.",
+       "Touchez **Enregistrer dans un fichier** et enregistrez le fichier.",
+       "Transférez le fichier sur l'autre appareil, par exemple par clé USB ou e-mail.",
+       "Là, touchez **Charger une planification sauvegardée** sur la page d'accueil et choisissez le fichier."
+      ],
+      "gut": [
+       "Si vous effacez les données du navigateur, vos planifications disparaissent aussi. Sauvegardez-les régulièrement.",
+       "Le fichier contient vos chiffres en clair. Ne le transmettez qu'à des personnes de confiance."
+      ]
+     },
+     "it": {
+      "titel": "Salvare la pianificazione e portarla con te",
+      "kurz": "Salvare come file, caricare su un altro dispositivo",
+      "meta": [
+       "**Dove:** **Rapporto e salvataggio**",
+       "**Durata:** 2 minuti"
+      ],
+      "ziel": "La tua pianificazione si trova solo sul tuo dispositivo. Come file puoi conservarla o trasferirla.",
+      "schritte": [
+       "Apri la pianificazione e scegli **Rapporto e salvataggio**.",
+       "Tocca **Salva come file** e salva il file.",
+       "Trasferisci il file sull'altro dispositivo, per esempio con una chiavetta USB o via e-mail.",
+       "Lì tocca **Carica pianificazione salvata** nella pagina iniziale e scegli il file."
+      ],
+      "gut": [
+       "Se cancelli i dati del browser, spariscono anche le pianificazioni. Salvale regolarmente.",
+       "Il file contiene i tuoi dati in chiaro. Consegnalo solo a persone di fiducia."
+      ]
+     },
+     "es": {
+      "titel": "Guardar la planificación y llevársela",
+      "kurz": "Guardar como archivo, cargar en otro dispositivo",
+      "meta": [
+       "**Dónde:** **Informe y copia de seguridad**",
+       "**Duración:** 2 minutos"
+      ],
+      "ziel": "Su planificación está solo en su dispositivo. Como archivo puede conservarla o pasarla a otro dispositivo.",
+      "schritte": [
+       "Abra la planificación y elija **Informe y copia de seguridad**.",
+       "Toque **Guardar como archivo** y guarde el archivo.",
+       "Pase el archivo al otro dispositivo, por ejemplo con una memoria USB o por correo electrónico.",
+       "Allí, toque **Cargar planificación guardada** en la página de inicio y elija el archivo."
+      ],
+      "gut": [
+       "Si borra los datos del navegador, también desaparecen sus planificaciones. Guárdelas con regularidad.",
+       "El archivo contiene sus datos de forma legible. Entréguelo solo a personas de confianza."
+      ]
+     },
+     "pt": {
+      "titel": "Guardar o planeamento e levá-lo consigo",
+      "kurz": "Guardar como ficheiro, carregar noutro dispositivo",
+      "meta": [
+       "**Onde:** **Relatório e cópia de segurança**",
+       "**Duração:** 2 minutos"
+      ],
+      "ziel": "O seu planeamento está apenas no seu dispositivo. Como ficheiro, pode guardá-lo ou passá-lo para outro dispositivo.",
+      "schritte": [
+       "Abra o planeamento e escolha **Relatório e cópia de segurança**.",
+       "Toque em **Guardar como ficheiro** e guarde o ficheiro.",
+       "Passe o ficheiro para o outro dispositivo, por exemplo com uma pen USB ou por e-mail.",
+       "Aí, toque em **Carregar planeamento guardado** na página inicial e escolha o ficheiro."
+      ],
+      "gut": [
+       "Se apagar os dados do navegador, os planeamentos também desaparecem. Guarde-os regularmente.",
+       "O ficheiro contém os seus dados de forma legível. Entregue-o apenas a pessoas de confiança."
+      ]
+     },
+     "pl": {
+      "titel": "Zapisz plan i zabierz go ze sobą",
+      "kurz": "Zapisz jako plik, wczytaj na innym urządzeniu",
+      "meta": [
+       "**Gdzie:** **Raport i zabezpieczenie**",
+       "**Czas:** 2 minuty"
+      ],
+      "ziel": "Twój plan znajduje się tylko na Twoim urządzeniu. Jako plik możesz go przechować lub przenieść na inne urządzenie.",
+      "schritte": [
+       "Otwórz plan i wybierz **Raport i zabezpieczenie**.",
+       "Dotknij **Zapisz jako plik** i zapisz plik.",
+       "Przenieś plik na drugie urządzenie, na przykład na pendrivie lub e-mailem.",
+       "Tam na stronie startowej dotknij **Wczytaj zabezpieczony plan** i wybierz plik."
+      ],
+      "gut": [
+       "Jeśli usuniesz dane przeglądarki, znikną też Twoje plany. Zapisuj je regularnie.",
+       "Plik zawiera Twoje dane w czytelnej postaci. Przekazuj go tylko zaufanym osobom."
+      ]
+     },
+     "tr": {
+      "titel": "Planı yedekleyin ve yanınıza alın",
+      "kurz": "Dosya olarak kaydedin, başka cihazda yükleyin",
+      "meta": [
+       "**Nerede:** **Rapor ve yedekleme**",
+       "**Süre:** 2 dakika"
+      ],
+      "ziel": "Planınız yalnızca cihazınızda bulunur. Dosya olarak saklayabilir veya başka bir cihaza aktarabilirsiniz.",
+      "schritte": [
+       "Planı açın ve **Rapor ve yedekleme** seçeneğini belirleyin.",
+       "**Dosya olarak kaydet** öğesine dokunun ve dosyayı kaydedin.",
+       "Dosyayı diğer cihaza aktarın, örneğin USB bellek veya e-posta ile.",
+       "Orada başlangıç sayfasında **Yedeklenen planı yükle** öğesine dokunun ve dosyayı seçin."
+      ],
+      "gut": [
+       "Tarayıcı verilerini silerseniz planlarınız da silinir. Bu nedenle düzenli olarak yedekleyin.",
+       "Dosya rakamlarınızı okunabilir biçimde içerir. Yalnızca güvendiğiniz kişilere verin."
+      ]
+     },
+     "uk": {
+      "titel": "Зберегти план і взяти його із собою",
+      "kurz": "Зберегти як файл, завантажити на іншому пристрої",
+      "meta": [
+       "**Де:** **Звіт і збереження**",
+       "**Тривалість:** 2 хвилини"
+      ],
+      "ziel": "Ваш план зберігається лише на вашому пристрої. Як файл ви можете його зберегти або перенести на інший пристрій.",
+      "schritte": [
+       "Відкрийте план і виберіть **Звіт і збереження**.",
+       "Торкніться **Зберегти як файл** і збережіть файл.",
+       "Перенесіть файл на інший пристрій, наприклад на USB-накопичувачі або електронною поштою.",
+       "Там на стартовій сторінці торкніться **Завантажити збережений план** і виберіть файл."
+      ],
+      "gut": [
+       "Якщо ви видалите дані браузера, зникнуть і ваші плани. Тому зберігайте їх регулярно.",
+       "Файл містить ваші дані у читабельному вигляді. Передавайте його лише людям, яким довіряєте."
+      ]
+     },
+     "el": {
+      "titel": "Αποθηκεύστε το σχέδιο και πάρτε το μαζί σας",
+      "kurz": "Αποθήκευση ως αρχείο, φόρτωση σε άλλη συσκευή",
+      "meta": [
+       "**Πού:** **Αναφορά και αντίγραφο ασφαλείας**",
+       "**Διάρκεια:** 2 λεπτά"
+      ],
+      "ziel": "Το σχέδιό σας βρίσκεται μόνο στη συσκευή σας. Ως αρχείο μπορείτε να το φυλάξετε ή να το μεταφέρετε σε άλλη συσκευή.",
+      "schritte": [
+       "Ανοίξτε το σχέδιο και επιλέξτε **Αναφορά και αντίγραφο ασφαλείας**.",
+       "Πατήστε **Αποθήκευση ως αρχείο** και αποθηκεύστε το αρχείο.",
+       "Μεταφέρετε το αρχείο στην άλλη συσκευή, για παράδειγμα με USB ή e-mail.",
+       "Εκεί πατήστε στην αρχική σελίδα **Φόρτωση αποθηκευμένου σχεδίου** και επιλέξτε το αρχείο."
+      ],
+      "gut": [
+       "Αν διαγράψετε τα δεδομένα του προγράμματος περιήγησης, χάνονται και τα σχέδιά σας. Αποθηκεύετέ τα τακτικά.",
+       "Το αρχείο περιέχει τα στοιχεία σας σε αναγνώσιμη μορφή. Δώστε το μόνο σε άτομα που εμπιστεύεστε."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "titel": {
+    "de": "Eingeben",
+    "en": "Entering your data",
+    "fr": "Saisir",
+    "it": "Inserire i dati",
+    "es": "Introducir datos",
+    "pt": "Introduzir dados",
+    "pl": "Wprowadzanie danych",
+    "tr": "Veri girişi",
+    "uk": "Введення даних",
+    "el": "Εισαγωγή στοιχείων"
+   },
+   "themen": [
+    {
+     "key": "bedarf",
+     "slug": "needs",
+     "de": {
+      "titel": "Bedarf ermitteln",
+      "kurz": "Wie viel Geld du im Ruhestand brauchst",
+      "meta": [
+       "**Wo:** **Bedarf im Ruhestand**",
+       "**Dauer:** 10 Minuten"
+      ],
+      "ziel": "Du findest heraus, wie viel Geld du im Ruhestand jeden Monat brauchst. Der Budget-Assistent hilft dir dabei.",
+      "schritte": [
+       "Öffne **Bedarf im Ruhestand** und klappe den **Budget-Assistent** auf.",
+       "Trage je Posten unter **Heute** ein, was du jetzt ausgibst.",
+       "Trage unter **Fällt weg** ein, was im Ruhestand entfällt (zum Beispiel Fahrten zur Arbeit), und unter **Kommt hinzu**, was neu dazukommt (zum Beispiel Reisen).",
+       "Tippe auf **Als Bedarf übernehmen**."
+      ],
+      "gut": [
+       "Gib alles in heutigem Geld ein. Die Inflation rechnet die App selbst dazu.",
+       "Kennst du deinen Bedarf schon, trage ihn direkt bei **Bedarf pro Monat in heutigem Geld** ein."
+      ]
+     },
+     "en": {
+      "titel": "Work out your needs",
+      "kurz": "How much money you need in retirement",
+      "meta": [
+       "**Where:** **Needs in retirement**",
+       "**Time:** 10 minutes"
+      ],
+      "ziel": "You find out how much money you need each month in retirement. The budget assistant helps you.",
+      "schritte": [
+       "Open **Needs in retirement** and expand the **Budget assistant**.",
+       "For each item, enter under **Today** what you spend now.",
+       "Under **No longer applies**, enter what you will no longer need in retirement (such as commuting), and under **Added** what will be new (such as travel).",
+       "Tap **Use as needs**."
+      ],
+      "gut": [
+       "Enter everything in today's money. The app adds inflation itself.",
+       "If you already know your needs, enter them directly under **Monthly needs in today's money**."
+      ]
+     },
+     "fr": {
+      "titel": "Déterminer vos besoins",
+      "kurz": "De combien d'argent vous aurez besoin à la retraite",
+      "meta": [
+       "**Où :** **Besoins à la retraite**",
+       "**Durée :** 10 minutes"
+      ],
+      "ziel": "Vous déterminez la somme dont vous aurez besoin chaque mois à la retraite. L'assistant budget vous aide.",
+      "schritte": [
+       "Ouvrez **Besoins à la retraite** et dépliez **Assistant budget**.",
+       "Pour chaque poste, indiquez sous **Aujourd'hui** ce que vous dépensez.",
+       "Sous **Disparaît**, indiquez ce qui ne sera plus nécessaire à la retraite (par exemple les trajets) et sous **S'ajoute** les nouvelles dépenses (par exemple les voyages).",
+       "Touchez **Reprendre comme besoin**."
+      ],
+      "gut": [
+       "Saisissez tout en valeur actuelle. L'application ajoute elle-même l'inflation.",
+       "Si vous connaissez déjà vos besoins, saisissez-les directement sous **Besoins mensuels en valeur d'aujourd'hui**."
+      ]
+     },
+     "it": {
+      "titel": "Calcolare il fabbisogno",
+      "kurz": "Quanto denaro ti serve in pensione",
+      "meta": [
+       "**Dove:** **Fabbisogno in pensione**",
+       "**Durata:** 10 minuti"
+      ],
+      "ziel": "Scopri quanto denaro ti servirà ogni mese in pensione. L'assistente budget ti aiuta.",
+      "schritte": [
+       "Apri **Fabbisogno in pensione** ed espandi **Assistente budget**.",
+       "Per ogni voce inserisci in **Oggi** quanto spendi adesso.",
+       "In **Viene meno** inserisci ciò che in pensione non serve più (per esempio il tragitto casa-lavoro) e in **Si aggiunge** le nuove spese (per esempio i viaggi).",
+       "Tocca **Usa come fabbisogno**."
+      ],
+      "gut": [
+       "Inserisci tutto in valori attuali. L'inflazione la aggiunge l'app.",
+       "Se conosci già il tuo fabbisogno, inseriscilo direttamente in **Fabbisogno mensile in valori di oggi**."
+      ]
+     },
+     "es": {
+      "titel": "Calcular sus necesidades",
+      "kurz": "Cuánto dinero necesita en la jubilación",
+      "meta": [
+       "**Dónde:** **Necesidades en la jubilación**",
+       "**Duración:** 10 minutos"
+      ],
+      "ziel": "Averigua cuánto dinero necesitará cada mes en la jubilación. El asistente de presupuesto le ayuda.",
+      "schritte": [
+       "Abra **Necesidades en la jubilación** y despliegue **Asistente de presupuesto**.",
+       "En cada partida, indique en **Hoy** lo que gasta ahora.",
+       "En **Desaparece**, indique lo que ya no necesitará en la jubilación (por ejemplo, los trayectos al trabajo) y en **Se añade** los gastos nuevos (por ejemplo, viajes).",
+       "Toque **Adoptar como necesidad**."
+      ],
+      "gut": [
+       "Introduzca todo en valor actual. La app añade la inflación por sí misma.",
+       "Si ya conoce sus necesidades, introdúzcalas directamente en **Necesidades mensuales en valor actual**."
+      ]
+     },
+     "pt": {
+      "titel": "Calcular as suas necessidades",
+      "kurz": "De quanto dinheiro precisa na reforma",
+      "meta": [
+       "**Onde:** **Necessidades na reforma**",
+       "**Duração:** 10 minutos"
+      ],
+      "ziel": "Descobre de quanto dinheiro precisará por mês na reforma. O assistente de orçamento ajuda.",
+      "schritte": [
+       "Abra **Necessidades na reforma** e expanda **Assistente de orçamento**.",
+       "Em cada item, indique em **Hoje** quanto gasta agora.",
+       "Em **Deixa de existir**, indique o que já não será necessário na reforma (por exemplo, deslocações para o trabalho) e em **Acresce** as despesas novas (por exemplo, viagens).",
+       "Toque em **Adotar como necessidade**."
+      ],
+      "gut": [
+       "Introduza tudo em valores atuais. A própria aplicação acrescenta a inflação.",
+       "Se já conhece as suas necessidades, introduza-as diretamente em **Necessidades mensais em valores de hoje**."
+      ]
+     },
+     "pl": {
+      "titel": "Oblicz swoje potrzeby",
+      "kurz": "Ile pieniędzy potrzebujesz na emeryturze",
+      "meta": [
+       "**Gdzie:** **Potrzeby na emeryturze**",
+       "**Czas:** 10 minut"
+      ],
+      "ziel": "Sprawdzasz, ile pieniędzy będziesz potrzebować co miesiąc na emeryturze. Pomoże Ci asystent budżetu.",
+      "schritte": [
+       "Otwórz **Potrzeby na emeryturze** i rozwiń **Asystent budżetu**.",
+       "Przy każdej pozycji wpisz w polu **Dziś**, ile teraz wydajesz.",
+       "W polu **Odpada** wpisz to, czego na emeryturze już nie będzie (na przykład dojazdy do pracy), a w polu **Dochodzi** nowe wydatki (na przykład podróże).",
+       "Dotknij **Przyjmij jako potrzeby**."
+      ],
+      "gut": [
+       "Wpisuj wszystko w dzisiejszych pieniądzach. Inflację aplikacja dolicza sama.",
+       "Jeśli znasz już swoje potrzeby, wpisz je bezpośrednio w **Miesięczne potrzeby w dzisiejszej wartości**."
+      ]
+     },
+     "tr": {
+      "titel": "İhtiyacınızı belirleyin",
+      "kurz": "Emeklilikte ne kadar paraya ihtiyacınız var",
+      "meta": [
+       "**Nerede:** **Emeklilikte ihtiyaç**",
+       "**Süre:** 10 dakika"
+      ],
+      "ziel": "Emeklilikte her ay ne kadar paraya ihtiyacınız olacağını belirlersiniz. Bütçe asistanı size yardımcı olur.",
+      "schritte": [
+       "**Emeklilikte ihtiyaç** sayfasını açın ve **Bütçe asistanı** bölümünü genişletin.",
+       "Her kalem için **Bugün** alanına şu anki harcamanızı girin.",
+       "**Ortadan kalkar** alanına emeklilikte artık gerekmeyecek giderleri (örneğin işe gidiş geliş), **Eklenir** alanına yeni giderleri (örneğin seyahatler) girin.",
+       "**İhtiyaç olarak kullan** öğesine dokunun."
+      ],
+      "gut": [
+       "Her şeyi bugünkü değerle girin. Enflasyonu uygulama kendisi ekler.",
+       "İhtiyacınızı zaten biliyorsanız doğrudan **Bugünkü parayla aylık ihtiyaç** alanına girin."
+      ]
+     },
+     "uk": {
+      "titel": "Визначити свої потреби",
+      "kurz": "Скільки грошей вам потрібно на пенсії",
+      "meta": [
+       "**Де:** **Потреби на пенсії**",
+       "**Тривалість:** 10 хвилин"
+      ],
+      "ziel": "Ви дізнаєтеся, скільки грошей вам потрібно щомісяця на пенсії. Вам допоможе помічник із бюджету.",
+      "schritte": [
+       "Відкрийте **Потреби на пенсії** і розгорніть **Бюджетний помічник**.",
+       "Для кожної статті вкажіть у полі **Сьогодні**, скільки ви витрачаєте зараз.",
+       "У полі **Відпадає** вкажіть те, що на пенсії вже не потрібно (наприклад, поїздки на роботу), а в полі **Додається** – нові витрати (наприклад, подорожі).",
+       "Торкніться **Взяти як потреби**."
+      ],
+      "gut": [
+       "Вводьте все у сьогоднішніх цінах. Інфляцію застосунок додає сам.",
+       "Якщо ви вже знаєте свої потреби, введіть їх безпосередньо в поле **Щомісячні потреби в сьогоднішніх цінах**."
+      ]
+     },
+     "el": {
+      "titel": "Υπολογίστε τις ανάγκες σας",
+      "kurz": "Πόσα χρήματα χρειάζεστε στη σύνταξη",
+      "meta": [
+       "**Πού:** **Ανάγκες στη σύνταξη**",
+       "**Διάρκεια:** 10 λεπτά"
+      ],
+      "ziel": "Βρίσκετε πόσα χρήματα θα χρειάζεστε κάθε μήνα στη σύνταξη. Σας βοηθά ο βοηθός προϋπολογισμού.",
+      "schritte": [
+       "Ανοίξτε **Ανάγκες στη σύνταξη** και αναπτύξτε **Βοηθός προϋπολογισμού**.",
+       "Σε κάθε κατηγορία γράψτε στο **Σήμερα** πόσα ξοδεύετε τώρα.",
+       "Στο **Καταργείται** γράψτε όσα δεν θα χρειάζονται πια στη σύνταξη (για παράδειγμα οι μετακινήσεις για τη δουλειά) και στο **Προστίθεται** τα νέα έξοδα (για παράδειγμα τα ταξίδια).",
+       "Πατήστε **Χρήση ως ανάγκες**."
+      ],
+      "gut": [
+       "Γράψτε τα πάντα σε σημερινές τιμές. Τον πληθωρισμό τον προσθέτει η εφαρμογή.",
+       "Αν γνωρίζετε ήδη τις ανάγκες σας, γράψτε τις απευθείας στο **Μηνιαίες ανάγκες σε σημερινές τιμές**."
+      ]
+     }
+    },
+    {
+     "key": "renten",
+     "slug": "pensions",
+     "de": {
+      "titel": "Rente und andere Einkünfte eintragen",
+      "kurz": "Gesetzliche Rente, Betriebsrente, Miete",
+      "meta": [
+       "**Wo:** **Einkünfte im Ruhestand**",
+       "**Dauer:** 10 Minuten"
+      ],
+      "ziel": "Du trägst ein, welche Einkünfte du im Ruhestand bekommst. Die App rechnet sie bis zum Rentenbeginn hoch.",
+      "schritte": [
+       "Wähle **Netto (einfach)**, wenn du deine Nettobeträge kennst, oder **Brutto (Deutschland)** für die Werte aus der Renteninformation.",
+       "Trage bei **Gesetzliche Rente** den Betrag und die jährliche Steigerung ein.",
+       "Wähle **Heutiger Wert** oder **Für Rentenbeginn**, je nachdem, wofür der Betrag gilt.",
+       "Nur bei Brutto: Tippe auf **Beiträge für alle Einkünfte berechnen** und übernimm den Steuersatz aus der **Schätzhilfe nach Tarif 2026**."
+      ],
+      "gut": [
+       "Die Renteninformation nennt Bruttobeträge in heutigem Geld.",
+       "Welche Unterlagen du brauchst, steht unter **Wo finde ich meine Werte?**.",
+       "Die Brutto-Eingabe gilt nur für Deutschland. In anderen Ländern nutze die Netto-Eingabe."
+      ]
+     },
+     "en": {
+      "titel": "Enter pensions and other income",
+      "kurz": "State pension, company pension, rent",
+      "meta": [
+       "**Where:** **Income in retirement**",
+       "**Time:** 10 minutes"
+      ],
+      "ziel": "You enter the income you will receive in retirement. The app projects it to the start of retirement.",
+      "schritte": [
+       "Choose **Net (simple)** if you know your net amounts, or **Gross (Germany)** for the figures from your German pension statement.",
+       "Under **Statutory pension**, enter the amount and the annual increase.",
+       "Choose **Today's value** or **For retirement start**, depending on what the amount refers to.",
+       "Gross only: tap **Calculate contributions for all income** and use the tax rate from the **Estimation aid based on 2026 tax scale**."
+      ],
+      "gut": [
+       "The German pension statement shows gross amounts in today's money.",
+       "**Where do I find my figures?** lists the documents you need.",
+       "Gross input applies to Germany only. In other countries, use net input."
+      ]
+     },
+     "fr": {
+      "titel": "Saisir la retraite et les autres revenus",
+      "kurz": "Retraite légale, retraite d'entreprise, loyers",
+      "meta": [
+       "**Où :** **Revenus à la retraite**",
+       "**Durée :** 10 minutes"
+      ],
+      "ziel": "Vous saisissez les revenus que vous percevrez à la retraite. L'application les projette jusqu'au début de la retraite.",
+      "schritte": [
+       "Choisissez **Net (simple)** si vous connaissez vos montants nets, ou **Brut (Allemagne)** pour les valeurs du relevé de retraite allemand.",
+       "Sous **Pension légale**, indiquez le montant et l'augmentation annuelle.",
+       "Choisissez **Valeur actuelle** ou **Pour le départ à la retraite**, selon ce que représente le montant.",
+       "En brut seulement : touchez **Calculer les cotisations pour tous les revenus** et reprenez le taux d'imposition de **Aide à l'estimation selon le barème 2026**."
+      ],
+      "gut": [
+       "Le relevé de retraite allemand indique des montants bruts en valeur actuelle.",
+       "**Où trouver mes valeurs ?** indique les documents nécessaires.",
+       "La saisie en brut ne vaut que pour l'Allemagne. Dans les autres pays, utilisez la saisie en net."
+      ]
+     },
+     "it": {
+      "titel": "Inserire la pensione e altri redditi",
+      "kurz": "Pensione pubblica, pensione aziendale, affitti",
+      "meta": [
+       "**Dove:** **Redditi in pensione**",
+       "**Durata:** 10 minuti"
+      ],
+      "ziel": "Inserisci i redditi che riceverai in pensione. L'app li proietta fino all'inizio della pensione.",
+      "schritte": [
+       "Scegli **Netto (semplice)** se conosci gli importi netti, oppure **Lordo (Germania)** per i valori dell'informativa pensionistica tedesca.",
+       "In **Pensione pubblica** inserisci l'importo e l'aumento annuo.",
+       "Scegli **Valore odierno** o **Per l'inizio della pensione**, a seconda di cosa indica l'importo.",
+       "Solo con il lordo: tocca **Calcola i contributi per tutti i redditi** e riprendi l'aliquota da **Aiuto alla stima secondo la tariffa 2026**."
+      ],
+      "gut": [
+       "L'informativa pensionistica tedesca indica importi lordi in valori attuali.",
+       "**Dove trovo i miei valori?** elenca i documenti che ti servono.",
+       "L'inserimento al lordo vale solo per la Germania. In altri Paesi usa l'inserimento al netto."
+      ]
+     },
+     "es": {
+      "titel": "Introducir la pensión y otros ingresos",
+      "kurz": "Pensión pública, pensión de empresa, alquileres",
+      "meta": [
+       "**Dónde:** **Ingresos en la jubilación**",
+       "**Duración:** 10 minutos"
+      ],
+      "ziel": "Introduce los ingresos que recibirá en la jubilación. La app los proyecta hasta el inicio de la jubilación.",
+      "schritte": [
+       "Elija **Neto (sencillo)** si conoce los importes netos, o **Bruto (Alemania)** para los valores de la información de pensiones alemana.",
+       "En **Pensión pública**, indique el importe y el aumento anual.",
+       "Elija **Valor actual** o **Para el inicio de la jubilación**, según a qué se refiera el importe.",
+       "Solo en bruto: toque **Calcular cotizaciones para todos los ingresos** y use el tipo impositivo de **Ayuda de estimación según la tarifa 2026**."
+      ],
+      "gut": [
+       "La información de pensiones alemana muestra importes brutos en valor actual.",
+       "**¿Dónde encuentro mis valores?** indica qué documentos necesita.",
+       "La introducción en bruto solo vale para Alemania. En otros países, use la introducción en neto."
+      ]
+     },
+     "pt": {
+      "titel": "Introduzir a pensão e outros rendimentos",
+      "kurz": "Pensão pública, pensão da empresa, rendas",
+      "meta": [
+       "**Onde:** **Rendimentos na reforma**",
+       "**Duração:** 10 minutos"
+      ],
+      "ziel": "Introduz os rendimentos que receberá na reforma. A aplicação projeta-os até ao início da reforma.",
+      "schritte": [
+       "Escolha **Líquido (simples)** se conhece os valores líquidos, ou **Bruto (Alemanha)** para os valores da informação de pensão alemã.",
+       "Em **Pensão pública**, indique o valor e o aumento anual.",
+       "Escolha **Valor atual** ou **Para o início da reforma**, conforme aquilo a que o valor se refere.",
+       "Só em bruto: toque em **Calcular contribuições para todos os rendimentos** e use a taxa de imposto de **Ajuda de estimativa segundo a tabela 2026**."
+      ],
+      "gut": [
+       "A informação de pensão alemã indica valores brutos em valores atuais.",
+       "**Onde encontro os meus valores?** indica os documentos de que precisa.",
+       "A introdução em bruto só se aplica à Alemanha. Noutros países, use a introdução em líquido."
+      ]
+     },
+     "pl": {
+      "titel": "Wpisz emeryturę i inne dochody",
+      "kurz": "Emerytura ustawowa, zakładowa, czynsz",
+      "meta": [
+       "**Gdzie:** **Dochody na emeryturze**",
+       "**Czas:** 10 minut"
+      ],
+      "ziel": "Wpisujesz dochody, które otrzymasz na emeryturze. Aplikacja przelicza je na początek emerytury.",
+      "schritte": [
+       "Wybierz **Netto (prosto)**, jeśli znasz kwoty netto, lub **Brutto (Niemcy)** dla wartości z niemieckiej informacji emerytalnej.",
+       "W **Emerytura ustawowa** wpisz kwotę i roczny wzrost.",
+       "Wybierz **Wartość dzisiejsza** lub **Na początek emerytury**, zależnie od tego, czego dotyczy kwota.",
+       "Tylko przy brutto: dotknij **Oblicz składki dla wszystkich dochodów** i przejmij stawkę podatku z **Pomoc w szacowaniu według skali 2026**."
+      ],
+      "gut": [
+       "Niemiecka informacja emerytalna podaje kwoty brutto w dzisiejszych pieniądzach.",
+       "**Gdzie znajdę swoje wartości?** podaje, jakich dokumentów potrzebujesz.",
+       "Wpisywanie brutto dotyczy tylko Niemiec. W innych krajach użyj kwot netto."
+      ]
+     },
+     "tr": {
+      "titel": "Emekli maaşı ve diğer gelirleri girin",
+      "kurz": "Yasal emeklilik, işyeri emekliliği, kira",
+      "meta": [
+       "**Nerede:** **Emeklilikte gelirler**",
+       "**Süre:** 10 dakika"
+      ],
+      "ziel": "Emeklilikte alacağınız gelirleri girersiniz. Uygulama bunları emeklilik başlangıcına kadar hesaplar.",
+      "schritte": [
+       "Net tutarlarınızı biliyorsanız **Net (basit)**, Almanya emeklilik bilgilendirmesindeki değerler için **Brüt (Almanya)** seçeneğini belirleyin.",
+       "**Yasal emeklilik maaşı** altında tutarı ve yıllık artışı girin.",
+       "Tutarın neyi gösterdiğine göre **Bugünkü değer** veya **Emeklilik başlangıcı için** seçeneğini belirleyin.",
+       "Yalnızca brütte: **Tüm gelirler için primleri hesapla** öğesine dokunun ve vergi oranını **2026 tarifesine göre tahmin yardımı** bölümünden alın."
+      ],
+      "gut": [
+       "Almanya emeklilik bilgilendirmesi brüt tutarları bugünkü değerle gösterir.",
+       "**Değerlerimi nerede bulurum?** bölümü hangi belgelere ihtiyacınız olduğunu gösterir.",
+       "Brüt giriş yalnızca Almanya için geçerlidir. Diğer ülkelerde net girişi kullanın."
+      ]
+     },
+     "uk": {
+      "titel": "Ввести пенсію та інші доходи",
+      "kurz": "Державна пенсія, пенсія від підприємства, оренда",
+      "meta": [
+       "**Де:** **Доходи на пенсії**",
+       "**Тривалість:** 10 хвилин"
+      ],
+      "ziel": "Ви вводите доходи, які отримуватимете на пенсії. Застосунок перераховує їх на початок пенсії.",
+      "schritte": [
+       "Виберіть **Нетто (просто)**, якщо знаєте суми нетто, або **Брутто (Німеччина)** для значень із німецької пенсійної інформації.",
+       "У розділі **Державна пенсія** вкажіть суму та щорічне зростання.",
+       "Виберіть **Сьогоднішня вартість** або **На початок пенсії**, залежно від того, чого стосується сума.",
+       "Лише для брутто: торкніться **Розрахувати внески для всіх доходів** і візьміть податкову ставку з розділу **Помічник з оцінки за шкалою 2026**."
+      ],
+      "gut": [
+       "Німецька пенсійна інформація наводить суми брутто у сьогоднішніх цінах.",
+       "Розділ **Де знайти мої значення?** пояснює, які документи вам потрібні.",
+       "Введення брутто діє лише для Німеччини. В інших країнах використовуйте введення нетто."
+      ]
+     },
+     "el": {
+      "titel": "Εισαγάγετε τη σύνταξη και άλλα εισοδήματα",
+      "kurz": "Δημόσια σύνταξη, επαγγελματική σύνταξη, ενοίκια",
+      "meta": [
+       "**Πού:** **Εισοδήματα στη σύνταξη**",
+       "**Διάρκεια:** 10 λεπτά"
+      ],
+      "ziel": "Εισάγετε τα εισοδήματα που θα λαμβάνετε στη σύνταξη. Η εφαρμογή τα υπολογίζει έως την έναρξη της σύνταξης.",
+      "schritte": [
+       "Επιλέξτε **Καθαρά (απλό)** αν γνωρίζετε τα καθαρά ποσά ή **Μικτά (Γερμανία)** για τις τιμές από τη γερμανική ενημέρωση σύνταξης.",
+       "Στο **Νόμιμη σύνταξη** γράψτε το ποσό και την ετήσια αύξηση.",
+       "Επιλέξτε **Σημερινή αξία** ή **Για την έναρξη της σύνταξης**, ανάλογα με το τι αφορά το ποσό.",
+       "Μόνο για μικτά: πατήστε **Υπολογισμός εισφορών για όλα τα εισοδήματα** και πάρτε τον φορολογικό συντελεστή από **Βοήθεια εκτίμησης βάσει κλίμακας 2026**."
+      ],
+      "gut": [
+       "Η γερμανική ενημέρωση σύνταξης αναφέρει μικτά ποσά σε σημερινές τιμές.",
+       "Το **Πού βρίσκω τις τιμές μου;** δείχνει ποια έγγραφα χρειάζεστε.",
+       "Η εισαγωγή μικτών ποσών ισχύει μόνο για τη Γερμανία. Σε άλλες χώρες χρησιμοποιήστε καθαρά ποσά."
+      ]
+     }
+    },
+    {
+     "key": "privat-versichert",
+     "slug": "private-insurance",
+     "de": {
+      "titel": "Privat versichert planen",
+      "kurz": "Beitrag und Zuschuss richtig eintragen",
+      "meta": [
+       "**Wo:** **Einkünfte im Ruhestand**",
+       "**Dauer:** 5 Minuten"
+      ],
+      "ziel": "Bist du in Deutschland privat krankenversichert, zieht die App deinen Beitrag einmal für alle Einkünfte ab.",
+      "schritte": [
+       "Wähle unter **Einkünfte im Ruhestand** die Eingabeart **Brutto (Deutschland)**.",
+       "Schalte in der Karte **Kranken- und Pflegeversicherung** den Schalter **Ich bin privat versichert** ein.",
+       "Trage deine Beiträge bei **Beitrag private Krankenversicherung** und **Beitrag private Pflegeversicherung** ein, in heutigem Geld.",
+       "Lass **Zuschuss der Rentenversicherung einrechnen** eingeschaltet, wenn du eine gesetzliche Rente bekommst."
+      ],
+      "gut": [
+       "Den Wert für **Absetzbarer Basisanteil** nennt die jährliche Bescheinigung deines Versicherers. Die App schlägt 80 % vor.",
+       "Der Musterplan Jonas zeigt ein ausgefülltes Beispiel."
+      ]
+     },
+     "en": {
+      "titel": "Plan with private health insurance",
+      "kurz": "Enter your premium and the subsidy correctly",
+      "meta": [
+       "**Where:** **Income in retirement**",
+       "**Time:** 5 minutes"
+      ],
+      "ziel": "If you have private health insurance in Germany, the app deducts your premium once for all your income.",
+      "schritte": [
+       "Under **Income in retirement**, choose **Gross (Germany)**.",
+       "On the **Health and long-term care insurance** card, turn on **I am privately insured**.",
+       "Enter your premiums under **Private health insurance premium** and **Private long-term care insurance premium**, in today's money.",
+       "Leave **Include pension insurance subsidy** on if you will receive a statutory pension."
+      ],
+      "gut": [
+       "Your insurer's annual certificate shows the value for **Deductible basic share**. The app suggests 80%.",
+       "The sample plan Jonas shows a completed example."
+      ]
+     },
+     "fr": {
+      "titel": "Planifier avec une assurance maladie privée",
+      "kurz": "Saisir correctement la cotisation et la subvention",
+      "meta": [
+       "**Où :** **Revenus à la retraite**",
+       "**Durée :** 5 minutes"
+      ],
+      "ziel": "Si vous avez une assurance maladie privée en Allemagne, l'application déduit votre cotisation une seule fois pour tous les revenus.",
+      "schritte": [
+       "Sous **Revenus à la retraite**, choisissez **Brut (Allemagne)**.",
+       "Dans la carte **Assurance maladie et dépendance**, activez **Je suis assuré privé**.",
+       "Saisissez vos cotisations sous **Prime d'assurance maladie privée** et **Prime d'assurance dépendance privée**, en valeur actuelle.",
+       "Laissez **Inclure la subvention de l'assurance retraite** activé si vous percevrez une retraite légale."
+      ],
+      "gut": [
+       "L'attestation annuelle de votre assureur indique la valeur pour **Part de base déductible**. L'application propose 80 %.",
+       "La planification exemple Jonas montre un exemple rempli."
+      ]
+     },
+     "it": {
+      "titel": "Pianificare con un'assicurazione sanitaria privata",
+      "kurz": "Inserire correttamente premio e contributo",
+      "meta": [
+       "**Dove:** **Redditi in pensione**",
+       "**Durata:** 5 minuti"
+      ],
+      "ziel": "Se in Germania hai un'assicurazione sanitaria privata, l'app detrae il premio una sola volta per tutti i redditi.",
+      "schritte": [
+       "In **Redditi in pensione** scegli **Lordo (Germania)**.",
+       "Nella scheda **Assicurazione sanitaria e per la non autosufficienza** attiva **Ho un'assicurazione privata**.",
+       "Inserisci i premi in **Premio assicurazione sanitaria privata** e **Premio assicurazione privata per la non autosufficienza**, in valori attuali.",
+       "Lascia attivo **Includi il contributo dell'assicurazione pensionistica** se riceverai una pensione pubblica."
+      ],
+      "gut": [
+       "Il certificato annuale del tuo assicuratore indica il valore per **Quota base deducibile**. L'app propone 80 %.",
+       "La pianificazione di esempio Jonas mostra un caso compilato."
+      ]
+     },
+     "es": {
+      "titel": "Planificar con seguro médico privado",
+      "kurz": "Introducir bien la cuota y la subvención",
+      "meta": [
+       "**Dónde:** **Ingresos en la jubilación**",
+       "**Duración:** 5 minutos"
+      ],
+      "ziel": "Si tiene un seguro médico privado en Alemania, la app descuenta su cuota una sola vez para todos los ingresos.",
+      "schritte": [
+       "En **Ingresos en la jubilación**, elija **Bruto (Alemania)**.",
+       "En la tarjeta **Seguro de enfermedad y de dependencia**, active **Tengo un seguro privado**.",
+       "Introduzca sus cuotas en **Prima del seguro de enfermedad privado** y **Prima del seguro de dependencia privado**, en valor actual.",
+       "Deje activado **Incluir la subvención del seguro de pensiones** si va a recibir una pensión pública."
+      ],
+      "gut": [
+       "El certificado anual de su aseguradora indica el valor para **Parte básica deducible**. La app propone el 80 %.",
+       "La planificación de ejemplo Jonas muestra un caso rellenado."
+      ]
+     },
+     "pt": {
+      "titel": "Planear com seguro de saúde privado",
+      "kurz": "Introduzir corretamente o prémio e o subsídio",
+      "meta": [
+       "**Onde:** **Rendimentos na reforma**",
+       "**Duração:** 5 minutos"
+      ],
+      "ziel": "Se tem um seguro de saúde privado na Alemanha, a aplicação desconta o prémio uma só vez para todos os rendimentos.",
+      "schritte": [
+       "Em **Rendimentos na reforma**, escolha **Bruto (Alemanha)**.",
+       "No cartão **Seguro de saúde e de dependência**, ative **Tenho um seguro privado**.",
+       "Introduza os prémios em **Prémio do seguro de saúde privado** e **Prémio do seguro de dependência privado**, em valores atuais.",
+       "Deixe **Incluir o subsídio do seguro de pensões** ativado se for receber uma pensão pública."
+      ],
+      "gut": [
+       "O certificado anual da sua seguradora indica o valor para **Parte básica dedutível**. A aplicação propõe 80 %.",
+       "O planeamento de exemplo Jonas mostra um caso preenchido."
+      ]
+     },
+     "pl": {
+      "titel": "Planuj z prywatnym ubezpieczeniem zdrowotnym",
+      "kurz": "Poprawnie wpisz składkę i dopłatę",
+      "meta": [
+       "**Gdzie:** **Dochody na emeryturze**",
+       "**Czas:** 5 minut"
+      ],
+      "ziel": "Jeśli masz w Niemczech prywatne ubezpieczenie zdrowotne, aplikacja odlicza składkę jeden raz od wszystkich dochodów.",
+      "schritte": [
+       "W **Dochody na emeryturze** wybierz **Brutto (Niemcy)**.",
+       "Na karcie **Ubezpieczenie zdrowotne i pielęgnacyjne** włącz **Mam ubezpieczenie prywatne**.",
+       "Wpisz składki w **Składka na prywatne ubezpieczenie zdrowotne** i **Składka na prywatne ubezpieczenie pielęgnacyjne**, w dzisiejszych pieniądzach.",
+       "Pozostaw włączone **Uwzględnij dopłatę z ubezpieczenia emerytalnego**, jeśli będziesz otrzymywać emeryturę ustawową."
+      ],
+      "gut": [
+       "Roczne zaświadczenie ubezpieczyciela podaje wartość dla **Odliczalna część podstawowa**. Aplikacja proponuje 80 %.",
+       "Plan przykładowy Jonas pokazuje wypełniony przykład."
+      ]
+     },
+     "tr": {
+      "titel": "Özel sağlık sigortasıyla planlayın",
+      "kurz": "Primi ve katkıyı doğru girin",
+      "meta": [
+       "**Nerede:** **Emeklilikte gelirler**",
+       "**Süre:** 5 dakika"
+      ],
+      "ziel": "Almanya'da özel sağlık sigortanız varsa uygulama priminizi tüm gelirler için bir kez düşer.",
+      "schritte": [
+       "**Emeklilikte gelirler** altında **Brüt (Almanya)** seçeneğini belirleyin.",
+       "**Sağlık ve bakım sigortası** kartında **Özel sigortalıyım** anahtarını açın.",
+       "Primlerinizi **Özel sağlık sigortası primi** ve **Özel bakım sigortası primi** alanlarına bugünkü değerle girin.",
+       "Yasal emekli maaşı alacaksanız **Emeklilik sigortası katkısını dahil et** anahtarını açık bırakın."
+      ],
+      "gut": [
+       "Sigorta şirketinizin yıllık belgesi **İndirilebilir temel pay** değerini gösterir. Uygulama %80 önerir.",
+       "Jonas örnek planı doldurulmuş bir örnek gösterir."
+      ]
+     },
+     "uk": {
+      "titel": "Планувати з приватним медичним страхуванням",
+      "kurz": "Правильно ввести внесок і доплату",
+      "meta": [
+       "**Де:** **Доходи на пенсії**",
+       "**Тривалість:** 5 хвилин"
+      ],
+      "ziel": "Якщо ви маєте приватне медичне страхування в Німеччині, застосунок віднімає внесок один раз для всіх доходів.",
+      "schritte": [
+       "У розділі **Доходи на пенсії** виберіть **Брутто (Німеччина)**.",
+       "На картці **Медичне страхування та страхування на випадок потреби в догляді** увімкніть **Я застрахований приватно**.",
+       "Введіть внески в поля **Внесок на приватне медичне страхування** і **Внесок на приватне страхування на випадок потреби в догляді** у сьогоднішніх цінах.",
+       "Залиште **Враховувати доплату пенсійного страхування** увімкненим, якщо отримуватимете державну пенсію."
+      ],
+      "gut": [
+       "Щорічна довідка вашого страховика містить значення для поля **Частка базового покриття, що віднімається**. Застосунок пропонує 80 %.",
+       "Зразковий план Jonas показує заповнений приклад."
+      ]
+     },
+     "el": {
+      "titel": "Σχεδιασμός με ιδιωτική ασφάλιση υγείας",
+      "kurz": "Σωστή εισαγωγή εισφοράς και επιδότησης",
+      "meta": [
+       "**Πού:** **Εισοδήματα στη σύνταξη**",
+       "**Διάρκεια:** 5 λεπτά"
+      ],
+      "ziel": "Αν έχετε ιδιωτική ασφάλιση υγείας στη Γερμανία, η εφαρμογή αφαιρεί την εισφορά σας μία φορά για όλα τα εισοδήματα.",
+      "schritte": [
+       "Στο **Εισοδήματα στη σύνταξη** επιλέξτε **Μικτά (Γερμανία)**.",
+       "Στην κάρτα **Ασφάλιση υγείας και μακροχρόνιας φροντίδας** ενεργοποιήστε **Έχω ιδιωτική ασφάλιση**.",
+       "Γράψτε τις εισφορές σας στα **Ασφάλιστρο ιδιωτικής ασφάλισης υγείας** και **Ασφάλιστρο ιδιωτικής ασφάλισης φροντίδας**, σε σημερινές τιμές.",
+       "Αφήστε ενεργό το **Συνυπολογισμός επιδότησης συνταξιοδοτικής ασφάλισης** αν θα λαμβάνετε δημόσια σύνταξη."
+      ],
+      "gut": [
+       "Η ετήσια βεβαίωση του ασφαλιστή σας αναφέρει την τιμή για **Εκπιπτόμενο βασικό μέρος**. Η εφαρμογή προτείνει 80 %.",
+       "Το δείγμα σχεδίου Jonas δείχνει ένα συμπληρωμένο παράδειγμα."
+      ]
+     }
+    },
+    {
+     "key": "vermoegen",
+     "slug": "assets",
+     "de": {
+      "titel": "Vermögen und Verträge eingeben",
+      "kurz": "Als eine Summe oder Vertrag für Vertrag",
+      "meta": [
+       "**Wo:** **Vorhandenes Vermögen**",
+       "**Dauer:** 5 bis 15 Minuten"
+      ],
+      "ziel": "Du trägst ein, was du schon hast und was du bereits sparst. Beides senkt die zusätzliche Sparrate.",
+      "schritte": [
+       "Öffne **Vorhandenes Vermögen**.",
+       "Wähle **Sammelbetrag** für eine einzige Summe oder **Einzelverträge** für mehrere Verträge.",
+       "Bei Einzelverträgen: Tippe auf **Vertrag hinzufügen** und wähle die Art.",
+       "Trage Bestand, Rendite und Kosten ein, bei Sparplänen auch die Rate. **Bis Rentenbeginn sparen** setzt das Sparende.",
+       "Bestätige mit **Übernehmen**."
+      ],
+      "gut": [
+       "Gerechnet wird nur die gewählte Eingabeart. So zählt nichts doppelt.",
+       "Rechne lieber mit vorsichtigen Renditen."
+      ]
+     },
+     "en": {
+      "titel": "Enter assets and contracts",
+      "kurz": "As one total or contract by contract",
+      "meta": [
+       "**Where:** **Existing assets**",
+       "**Time:** 5 to 15 minutes"
+      ],
+      "ziel": "You enter what you already have and what you are already saving. Both lower the additional savings amount.",
+      "schritte": [
+       "Open **Existing assets**.",
+       "Choose **Combined amount** for a single total or **Individual contracts** for several contracts.",
+       "For individual contracts, tap **Add contract** and choose the type.",
+       "Enter the balance, return and costs, and for savings plans the monthly amount too. **Save until retirement** sets the end date.",
+       "Confirm with **Apply**."
+      ],
+      "gut": [
+       "Only the selected input type is used, so nothing is counted twice.",
+       "It is better to assume cautious returns."
+      ]
+     },
+     "fr": {
+      "titel": "Saisir le patrimoine et les contrats",
+      "kurz": "En une somme ou contrat par contrat",
+      "meta": [
+       "**Où :** **Patrimoine existant**",
+       "**Durée :** 5 à 15 minutes"
+      ],
+      "ziel": "Vous saisissez ce que vous possédez et ce que vous épargnez déjà. Les deux réduisent l'épargne supplémentaire.",
+      "schritte": [
+       "Ouvrez **Patrimoine existant**.",
+       "Choisissez **Montant global** pour une seule somme ou **Contrats individuels** pour plusieurs contrats.",
+       "Pour des contrats individuels, touchez **Ajouter un contrat** et choisissez le type.",
+       "Indiquez l'avoir, le rendement et les frais, et pour les plans d'épargne aussi le versement. **Épargner jusqu'à la retraite** fixe la fin des versements.",
+       "Confirmez avec **Appliquer**."
+      ],
+      "gut": [
+       "Seul le mode de saisie choisi est pris en compte. Rien n'est compté deux fois.",
+       "Prévoyez plutôt des rendements prudents."
+      ]
+     },
+     "it": {
+      "titel": "Inserire patrimonio e contratti",
+      "kurz": "Come somma unica o contratto per contratto",
+      "meta": [
+       "**Dove:** **Patrimonio esistente**",
+       "**Durata:** 5–15 minuti"
+      ],
+      "ziel": "Inserisci ciò che hai già e ciò che già risparmi. Entrambi riducono il risparmio aggiuntivo.",
+      "schritte": [
+       "Apri **Patrimonio esistente**.",
+       "Scegli **Importo complessivo** per una somma unica o **Contratti singoli** per più contratti.",
+       "Per i singoli contratti tocca **Aggiungi contratto** e scegli il tipo.",
+       "Inserisci saldo, rendimento e costi, e per i piani di accumulo anche la rata. **Risparmia fino alla pensione** imposta la fine dei versamenti.",
+       "Conferma con **Applica**."
+      ],
+      "gut": [
+       "Conta solo il tipo di inserimento scelto. Così nulla viene contato due volte.",
+       "Meglio ipotizzare rendimenti prudenti."
+      ]
+     },
+     "es": {
+      "titel": "Introducir patrimonio y contratos",
+      "kurz": "Como una suma o contrato por contrato",
+      "meta": [
+       "**Dónde:** **Patrimonio existente**",
+       "**Duración:** 5 a 15 minutos"
+      ],
+      "ziel": "Introduce lo que ya tiene y lo que ya ahorra. Ambas cosas reducen el ahorro adicional.",
+      "schritte": [
+       "Abra **Patrimonio existente**.",
+       "Elija **Importe global** para una sola suma o **Contratos individuales** para varios contratos.",
+       "Para contratos individuales, toque **Añadir contrato** y elija el tipo.",
+       "Indique saldo, rentabilidad y costes y, en los planes de ahorro, también la cuota. **Ahorrar hasta la jubilación** fija el final de las aportaciones.",
+       "Confirme con **Aplicar**."
+      ],
+      "gut": [
+       "Solo cuenta el tipo de introducción elegido. Así nada se cuenta dos veces.",
+       "Es mejor suponer rentabilidades prudentes."
+      ]
+     },
+     "pt": {
+      "titel": "Introduzir património e contratos",
+      "kurz": "Como um total ou contrato a contrato",
+      "meta": [
+       "**Onde:** **Património existente**",
+       "**Duração:** 5 a 15 minutos"
+      ],
+      "ziel": "Introduz o que já tem e o que já poupa. Ambos reduzem a poupança adicional.",
+      "schritte": [
+       "Abra **Património existente**.",
+       "Escolha **Montante global** para um único total ou **Contratos individuais** para vários contratos.",
+       "Para contratos individuais, toque em **Adicionar contrato** e escolha o tipo.",
+       "Indique o saldo, o rendimento e os custos e, nos planos de poupança, também a prestação. **Poupar até à reforma** define o fim das entregas.",
+       "Confirme com **Aplicar**."
+      ],
+      "gut": [
+       "Só conta o tipo de introdução escolhido. Assim, nada é contado duas vezes.",
+       "É melhor contar com rendimentos prudentes."
+      ]
+     },
+     "pl": {
+      "titel": "Wpisz majątek i umowy",
+      "kurz": "Jako jedną sumę lub umowa po umowie",
+      "meta": [
+       "**Gdzie:** **Istniejący majątek**",
+       "**Czas:** 5–15 minut"
+      ],
+      "ziel": "Wpisujesz, co już masz i ile już oszczędzasz. Jedno i drugie obniża dodatkową kwotę oszczędności.",
+      "schritte": [
+       "Otwórz **Istniejący majątek**.",
+       "Wybierz **Kwota łączna** dla jednej sumy lub **Pojedyncze umowy** dla kilku umów.",
+       "Przy pojedynczych umowach dotknij **Dodaj umowę** i wybierz rodzaj.",
+       "Wpisz stan, stopę zwrotu i koszty, a przy planach oszczędzania także ratę. **Oszczędzaj do emerytury** ustawia koniec wpłat.",
+       "Potwierdź przyciskiem **Zastosuj**."
+      ],
+      "gut": [
+       "Liczy się tylko wybrany sposób wpisywania. Dzięki temu nic nie jest liczone podwójnie.",
+       "Lepiej zakładać ostrożne stopy zwrotu."
+      ]
+     },
+     "tr": {
+      "titel": "Varlıkları ve sözleşmeleri girin",
+      "kurz": "Tek toplam olarak veya sözleşme sözleşme",
+      "meta": [
+       "**Nerede:** **Mevcut varlıklar**",
+       "**Süre:** 5–15 dakika"
+      ],
+      "ziel": "Şu an sahip olduklarınızı ve zaten biriktirdiklerinizi girersiniz. Her ikisi de ek birikim tutarını düşürür.",
+      "schritte": [
+       "**Mevcut varlıklar** sayfasını açın.",
+       "Tek bir toplam için **Toplu tutar**, birden fazla sözleşme için **Tekil sözleşmeler** seçeneğini belirleyin.",
+       "Tek tek sözleşmelerde **Sözleşme ekle** öğesine dokunun ve türü seçin.",
+       "Bakiyeyi, getiriyi ve maliyetleri, birikim planlarında ayrıca aylık tutarı girin. **Emekliliğe kadar biriktir** ödemelerin sonunu belirler.",
+       "**Uygula** ile onaylayın."
+      ],
+      "gut": [
+       "Yalnızca seçilen giriş türü hesaba katılır. Böylece hiçbir şey iki kez sayılmaz.",
+       "Temkinli getirilerle hesaplamak daha iyidir."
+      ]
+     },
+     "uk": {
+      "titel": "Ввести майно та договори",
+      "kurz": "Однією сумою або договір за договором",
+      "meta": [
+       "**Де:** **Наявний капітал**",
+       "**Тривалість:** 5–15 хвилин"
+      ],
+      "ziel": "Ви вводите те, що вже маєте, і те, що вже заощаджуєте. І те, і інше зменшує додаткову суму заощаджень.",
+      "schritte": [
+       "Відкрийте **Наявний капітал**.",
+       "Виберіть **Загальна сума** для однієї суми або **Окремі договори** для кількох договорів.",
+       "Для окремих договорів торкніться **Додати договір** і виберіть вид.",
+       "Вкажіть залишок, дохідність і витрати, а для планів заощаджень також внесок. **Заощаджувати до пенсії** встановлює кінець внесків.",
+       "Підтвердьте кнопкою **Застосувати**."
+      ],
+      "gut": [
+       "Враховується лише вибраний спосіб введення. Так нічого не рахується двічі.",
+       "Краще закладати обережну дохідність."
+      ]
+     },
+     "el": {
+      "titel": "Εισαγάγετε περιουσία και συμβόλαια",
+      "kurz": "Ως ένα ποσό ή ένα ένα τα συμβόλαια",
+      "meta": [
+       "**Πού:** **Υφιστάμενη περιουσία**",
+       "**Διάρκεια:** 5–15 λεπτά"
+      ],
+      "ziel": "Εισάγετε όσα έχετε ήδη και όσα ήδη αποταμιεύετε. Και τα δύο μειώνουν την πρόσθετη αποταμίευση.",
+      "schritte": [
+       "Ανοίξτε **Υφιστάμενη περιουσία**.",
+       "Επιλέξτε **Συνολικό ποσό** για ένα μόνο ποσό ή **Μεμονωμένα συμβόλαια** για περισσότερα συμβόλαια.",
+       "Για μεμονωμένα συμβόλαια πατήστε **Προσθήκη συμβολαίου** και επιλέξτε το είδος.",
+       "Γράψτε το υπόλοιπο, την απόδοση και τα έξοδα και, στα αποταμιευτικά προγράμματα, και τη δόση. Το **Αποταμίευση έως τη σύνταξη** ορίζει το τέλος των καταβολών.",
+       "Επιβεβαιώστε με **Εφαρμογή**."
+      ],
+      "gut": [
+       "Υπολογίζεται μόνο ο επιλεγμένος τρόπος εισαγωγής. Έτσι τίποτα δεν μετράει δύο φορές.",
+       "Καλύτερα να υπολογίζετε με συγκρατημένες αποδόσεις."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "titel": {
+    "de": "Auswerten",
+    "en": "Understanding results",
+    "fr": "Analyser",
+    "it": "Capire i risultati",
+    "es": "Entender el resultado",
+    "pt": "Compreender o resultado",
+    "pl": "Analiza wyniku",
+    "tr": "Sonucu anlama",
+    "uk": "Аналіз результату",
+    "el": "Κατανόηση αποτελέσματος"
+   },
+   "themen": [
+    {
+     "key": "sparrate-verstehen",
+     "slug": "savings-amount",
+     "de": {
+      "titel": "Sparrate verstehen",
+      "kurz": "Woher die Zahl kommt",
+      "meta": [
+       "**Wo:** **Überblick**",
+       "**Dauer:** 5 Minuten"
+      ],
+      "ziel": "Die Sparrate ist der Betrag, den du ab jetzt jeden Monat zusätzlich sparen musst. Der Überblick zeigt, wie sie entsteht.",
+      "schritte": [
+       "Öffne den **Überblick**. Die große Zahl oben ist die zusätzliche Sparrate.",
+       "Lies die Versorgungslücke ab: Bedarf minus Nettoeinkünfte bei Rentenbeginn.",
+       "Sieh dir **So entsteht die Sparrate** an: Kapitalbedarf minus vorhandenes Vermögen ergibt, was noch fehlt.",
+       "Schalte **Rechenweg anzeigen** ein, wenn du jeden Schritt nachrechnen möchtest."
+      ],
+      "gut": [
+       "Große Beträge enthalten viel Inflation. Die heutige Kaufkraft steht direkt darunter.",
+       "**Sensitivität anzeigen** zeigt das Ergebnis bei 1 Prozentpunkt weniger und mehr Rendite."
+      ]
+     },
+     "en": {
+      "titel": "Understand the savings amount",
+      "kurz": "Where the figure comes from",
+      "meta": [
+       "**Where:** **Overview**",
+       "**Time:** 5 minutes"
+      ],
+      "ziel": "This is the amount you need to save in addition every month from now on. The overview shows how it is calculated.",
+      "schritte": [
+       "Open the **Overview**. The large figure at the top is the additional savings amount.",
+       "Read the pension gap: needs minus net income at the start of retirement.",
+       "Look at **How the savings rate is calculated**: capital needed minus existing assets gives what is still missing.",
+       "Turn on **Show calculation** if you want to check every step."
+      ],
+      "gut": [
+       "Large amounts include a lot of inflation. Today's purchasing power is shown right below.",
+       "**Show sensitivity** shows the result with a return 1 percentage point lower and higher."
+      ]
+     },
+     "fr": {
+      "titel": "Comprendre l'épargne mensuelle",
+      "kurz": "D'où vient ce chiffre",
+      "meta": [
+       "**Où :** **Vue d'ensemble**",
+       "**Durée :** 5 minutes"
+      ],
+      "ziel": "C'est la somme que vous devez épargner en plus chaque mois à partir de maintenant. L'aperçu montre son calcul.",
+      "schritte": [
+       "Ouvrez **Vue d'ensemble**. Le grand chiffre en haut est l'épargne mensuelle supplémentaire.",
+       "Lisez le déficit de retraite : besoins moins revenus nets au début de la retraite.",
+       "Regardez **Comment l'épargne est calculée** : le capital nécessaire moins le patrimoine existant donne ce qui manque.",
+       "Activez **Afficher le calcul** si vous voulez vérifier chaque étape."
+      ],
+      "gut": [
+       "Les grands montants contiennent beaucoup d'inflation. Le pouvoir d'achat actuel figure juste en dessous.",
+       "**Afficher la sensibilité** montre le résultat avec 1 point de rendement en moins et en plus."
+      ]
+     },
+     "it": {
+      "titel": "Capire il risparmio mensile",
+      "kurz": "Da dove viene il numero",
+      "meta": [
+       "**Dove:** **Panoramica**",
+       "**Durata:** 5 minuti"
+      ],
+      "ziel": "È la somma che da ora devi risparmiare in più ogni mese. La panoramica mostra come si forma.",
+      "schritte": [
+       "Apri **Panoramica**. Il numero grande in alto è il risparmio mensile aggiuntivo.",
+       "Leggi il divario pensionistico: fabbisogno meno redditi netti all'inizio della pensione.",
+       "Guarda **Come si calcola il risparmio**: capitale necessario meno patrimonio esistente dà quanto manca ancora.",
+       "Attiva **Mostra il calcolo** se vuoi verificare ogni passaggio."
+      ],
+      "gut": [
+       "Le somme elevate contengono molta inflazione. Il potere d'acquisto attuale è indicato subito sotto.",
+       "**Mostra sensibilità** mostra il risultato con 1 punto percentuale di rendimento in meno e in più."
+      ]
+     },
+     "es": {
+      "titel": "Entender el ahorro mensual",
+      "kurz": "De dónde sale la cifra",
+      "meta": [
+       "**Dónde:** **Resumen**",
+       "**Duración:** 5 minutos"
+      ],
+      "ziel": "Es la cantidad que debe ahorrar de más cada mes a partir de ahora. El resumen muestra cómo se calcula.",
+      "schritte": [
+       "Abra **Resumen**. La cifra grande de arriba es el ahorro mensual adicional.",
+       "Lea la brecha de pensión: necesidades menos ingresos netos al inicio de la jubilación.",
+       "Mire **Cómo se calcula el ahorro**: el capital necesario menos el patrimonio existente da lo que falta.",
+       "Active **Mostrar el cálculo** si quiere comprobar cada paso."
+      ],
+      "gut": [
+       "Las cantidades grandes contienen mucha inflación. El poder adquisitivo actual aparece justo debajo.",
+       "**Mostrar sensibilidad** muestra el resultado con 1 punto porcentual menos y más de rentabilidad."
+      ]
+     },
+     "pt": {
+      "titel": "Compreender a poupança mensal",
+      "kurz": "De onde vem o valor",
+      "meta": [
+       "**Onde:** **Visão geral**",
+       "**Duração:** 5 minutos"
+      ],
+      "ziel": "É o valor que tem de poupar a mais todos os meses a partir de agora. A visão geral mostra como é calculado.",
+      "schritte": [
+       "Abra **Visão geral**. O número grande em cima é a poupança mensal adicional.",
+       "Veja a lacuna de pensão: necessidades menos rendimentos líquidos no início da reforma.",
+       "Veja **Como se calcula a poupança**: o capital necessário menos o património existente dá o que ainda falta.",
+       "Ative **Mostrar o cálculo** se quiser verificar cada passo."
+      ],
+      "gut": [
+       "Os valores altos contêm muita inflação. O poder de compra atual está logo por baixo.",
+       "**Mostrar sensibilidade** mostra o resultado com 1 ponto percentual de rendimento a menos e a mais."
+      ]
+     },
+     "pl": {
+      "titel": "Zrozum kwotę oszczędności",
+      "kurz": "Skąd bierze się ta liczba",
+      "meta": [
+       "**Gdzie:** **Przegląd**",
+       "**Czas:** 5 minut"
+      ],
+      "ziel": "To kwota, którą od teraz trzeba dodatkowo odkładać co miesiąc. Przegląd pokazuje, jak powstaje.",
+      "schritte": [
+       "Otwórz **Przegląd**. Duża liczba na górze to dodatkowa miesięczna kwota oszczędności.",
+       "Odczytaj lukę emerytalną: potrzeby minus dochody netto na początku emerytury.",
+       "Zobacz **Jak powstaje kwota oszczędzania**: potrzebny kapitał minus posiadany majątek daje to, czego jeszcze brakuje.",
+       "Włącz **Pokaż obliczenie**, jeśli chcesz sprawdzić każdy krok."
+      ],
+      "gut": [
+       "Duże kwoty zawierają dużo inflacji. Dzisiejsza siła nabywcza jest podana tuż pod nimi.",
+       "**Pokaż wrażliwość** pokazuje wynik przy stopie zwrotu niższej i wyższej o 1 punkt procentowy."
+      ]
+     },
+     "tr": {
+      "titel": "Birikim tutarını anlayın",
+      "kurz": "Rakam nereden geliyor",
+      "meta": [
+       "**Nerede:** **Genel bakış**",
+       "**Süre:** 5 dakika"
+      ],
+      "ziel": "Bu, bundan sonra her ay ek olarak biriktirmeniz gereken tutardır. Genel bakış nasıl hesaplandığını gösterir.",
+      "schritte": [
+       "**Genel bakış** sayfasını açın. Üstteki büyük rakam ek aylık birikim tutarıdır.",
+       "Emeklilik açığını okuyun: emeklilik başlangıcında ihtiyaç eksi net gelirler.",
+       "**Birikim tutarı nasıl oluşur** bölümüne bakın: gerekli sermaye eksi mevcut varlık, hâlâ eksik olanı verir.",
+       "Her adımı kontrol etmek istiyorsanız **Hesaplamayı göster** anahtarını açın."
+      ],
+      "gut": [
+       "Büyük tutarlar yüksek oranda enflasyon içerir. Bugünkü satın alma gücü hemen altında yazar.",
+       "**Duyarlılığı göster**, getiri 1 yüzde puanı düşük ve yüksek olduğunda sonucu gösterir."
+      ]
+     },
+     "uk": {
+      "titel": "Зрозуміти суму заощаджень",
+      "kurz": "Звідки береться це число",
+      "meta": [
+       "**Де:** **Огляд**",
+       "**Тривалість:** 5 хвилин"
+      ],
+      "ziel": "Це сума, яку вам відтепер потрібно додатково відкладати щомісяця. Огляд показує, як вона виникає.",
+      "schritte": [
+       "Відкрийте **Огляд**. Велике число вгорі – це додаткова щомісячна сума заощаджень.",
+       "Подивіться на пенсійний розрив: потреби мінус доходи нетто на початку пенсії.",
+       "Перегляньте **Як розраховуються заощадження**: потрібний капітал мінус наявне майно – це те, чого ще бракує.",
+       "Увімкніть **Показати розрахунок**, якщо хочете перевірити кожен крок."
+      ],
+      "gut": [
+       "Великі суми містять багато інфляції. Сьогоднішня купівельна спроможність вказана одразу нижче.",
+       "**Показати чутливість** показує результат за дохідності на 1 відсотковий пункт меншої та більшої."
+      ]
+     },
+     "el": {
+      "titel": "Κατανοήστε τη μηνιαία αποταμίευση",
+      "kurz": "Από πού προκύπτει ο αριθμός",
+      "meta": [
+       "**Πού:** **Επισκόπηση**",
+       "**Διάρκεια:** 5 λεπτά"
+      ],
+      "ziel": "Είναι το ποσό που πρέπει από τώρα να αποταμιεύετε επιπλέον κάθε μήνα. Η επισκόπηση δείχνει πώς προκύπτει.",
+      "schritte": [
+       "Ανοίξτε **Επισκόπηση**. Ο μεγάλος αριθμός επάνω είναι η πρόσθετη μηνιαία αποταμίευση.",
+       "Δείτε το συνταξιοδοτικό κενό: ανάγκες μείον καθαρά εισοδήματα στην έναρξη της σύνταξης.",
+       "Δείτε **Πώς προκύπτει η αποταμίευση**: το απαιτούμενο κεφάλαιο μείον την υπάρχουσα περιουσία δίνει ό,τι λείπει ακόμη.",
+       "Ενεργοποιήστε **Εμφάνιση υπολογισμού** αν θέλετε να ελέγξετε κάθε βήμα."
+      ],
+      "gut": [
+       "Τα μεγάλα ποσά περιέχουν πολύ πληθωρισμό. Η σημερινή αγοραστική δύναμη αναγράφεται ακριβώς από κάτω.",
+       "Το **Εμφάνιση ευαισθησίας** δείχνει το αποτέλεσμα με απόδοση κατά 1 ποσοστιαία μονάδα χαμηλότερη και υψηλότερη."
+      ]
+     }
+    },
+    {
+     "key": "sparrate-senken",
+     "slug": "lower-savings",
+     "de": {
+      "titel": "Sparrate senken",
+      "kurz": "Stellschrauben vergleichen",
+      "meta": [
+       "**Wo:** **Überblick**",
+       "**Dauer:** 5 Minuten"
+      ],
+      "ziel": "Ist die Sparrate zu hoch, siehst du hier, welche Änderung wie viel bringt.",
+      "schritte": [
+       "Öffne im **Überblick** die Karte **Was senkt die Sparrate?**.",
+       "Vergleiche die Stellschrauben, zum Beispiel später in Rente gehen oder jedes Jahr etwas mehr sparen.",
+       "Mit **Steigende Sparrate übernehmen** beginnst du niedriger und erhöhst die Rate jedes Jahr.",
+       "Andere Änderungen trägst du auf den Eingabeseiten ein."
+      ],
+      "gut": [
+       "Probiere Ideen an einer Kopie aus: Startseite › **Mehr** › **Kopieren**.",
+       "Mehr Rendite bedeutet meist auch mehr Risiko."
+      ]
+     },
+     "en": {
+      "titel": "Lower the savings amount",
+      "kurz": "Compare your options",
+      "meta": [
+       "**Where:** **Overview**",
+       "**Time:** 5 minutes"
+      ],
+      "ziel": "If the savings amount is too high, you can see here how much each change helps.",
+      "schritte": [
+       "In the **Overview**, find the **What lowers the savings amount?** card.",
+       "Compare the options, such as retiring later or saving a little more each year.",
+       "With **Use rising savings**, you start lower and increase the amount every year.",
+       "Enter other changes on the input pages."
+      ],
+      "gut": [
+       "Try out ideas on a copy: start page › **More** › **Copy**.",
+       "A higher return usually also means higher risk."
+      ]
+     },
+     "fr": {
+      "titel": "Réduire l'épargne mensuelle",
+      "kurz": "Comparer les leviers",
+      "meta": [
+       "**Où :** **Vue d'ensemble**",
+       "**Durée :** 5 minutes"
+      ],
+      "ziel": "Si l'épargne mensuelle est trop élevée, vous voyez ici l'effet de chaque changement.",
+      "schritte": [
+       "Sous **Vue d'ensemble**, cherchez la carte **Qu'est-ce qui réduit l'épargne ?**.",
+       "Comparez les leviers, par exemple partir plus tard à la retraite ou épargner un peu plus chaque année.",
+       "Avec **Adopter l'épargne croissante**, vous commencez plus bas et augmentez le versement chaque année.",
+       "Saisissez les autres changements sur les pages de saisie."
+      ],
+      "gut": [
+       "Testez vos idées sur une copie : page d'accueil › **Plus** › **Copier**.",
+       "Un rendement plus élevé signifie en général aussi plus de risque."
+      ]
+     },
+     "it": {
+      "titel": "Ridurre il risparmio mensile",
+      "kurz": "Confrontare le leve",
+      "meta": [
+       "**Dove:** **Panoramica**",
+       "**Durata:** 5 minuti"
+      ],
+      "ziel": "Se il risparmio mensile è troppo alto, qui vedi quanto incide ogni modifica.",
+      "schritte": [
+       "In **Panoramica** cerca la scheda **Cosa riduce il risparmio?**.",
+       "Confronta le leve, per esempio andare in pensione più tardi o risparmiare ogni anno un po' di più.",
+       "Con **Usa il risparmio crescente** inizi con meno e aumenti la rata ogni anno.",
+       "Le altre modifiche le inserisci nelle pagine di inserimento."
+      ],
+      "gut": [
+       "Prova le idee su una copia: pagina iniziale › **Altro** › **Copia**.",
+       "Un rendimento più alto comporta di solito anche più rischio."
+      ]
+     },
+     "es": {
+      "titel": "Reducir el ahorro mensual",
+      "kurz": "Comparar las opciones",
+      "meta": [
+       "**Dónde:** **Resumen**",
+       "**Duración:** 5 minutos"
+      ],
+      "ziel": "Si el ahorro mensual es demasiado alto, aquí ve cuánto aporta cada cambio.",
+      "schritte": [
+       "En **Resumen**, busque la tarjeta **¿Qué reduce el ahorro?**.",
+       "Compare las opciones, por ejemplo jubilarse más tarde o ahorrar un poco más cada año.",
+       "Con **Aplicar ahorro creciente** empieza con menos y aumenta la cuota cada año.",
+       "Introduzca los demás cambios en las páginas de entrada."
+      ],
+      "gut": [
+       "Pruebe sus ideas en una copia: página de inicio › **Más** › **Copiar**.",
+       "Más rentabilidad suele significar también más riesgo."
+      ]
+     },
+     "pt": {
+      "titel": "Reduzir a poupança mensal",
+      "kurz": "Comparar as opções",
+      "meta": [
+       "**Onde:** **Visão geral**",
+       "**Duração:** 5 minutos"
+      ],
+      "ziel": "Se a poupança mensal for demasiado alta, vê aqui quanto ajuda cada alteração.",
+      "schritte": [
+       "Em **Visão geral**, procure o cartão **O que reduz a poupança?**.",
+       "Compare as opções, por exemplo reformar-se mais tarde ou poupar um pouco mais todos os anos.",
+       "Com **Aplicar poupança crescente**, começa com menos e aumenta a prestação todos os anos.",
+       "Introduza as outras alterações nas páginas de introdução."
+      ],
+      "gut": [
+       "Experimente ideias numa cópia: página inicial › **Mais** › **Copiar**.",
+       "Mais rendimento significa, em geral, também mais risco."
+      ]
+     },
+     "pl": {
+      "titel": "Obniż kwotę oszczędności",
+      "kurz": "Porównaj możliwości",
+      "meta": [
+       "**Gdzie:** **Przegląd**",
+       "**Czas:** 5 minut"
+      ],
+      "ziel": "Jeśli kwota oszczędności jest za wysoka, zobaczysz tu, ile daje każda zmiana.",
+      "schritte": [
+       "W **Przegląd** znajdź kartę **Co obniża ratę oszczędności?**.",
+       "Porównaj możliwości, na przykład późniejszą emeryturę lub oszczędzanie co roku nieco więcej.",
+       "Z **Przyjmij rosnącą ratę oszczędności** zaczynasz od niższej kwoty i zwiększasz ją co roku.",
+       "Inne zmiany wpisz na stronach z danymi."
+      ],
+      "gut": [
+       "Wypróbuj pomysły na kopii: strona startowa › **Więcej** › **Kopiuj**.",
+       "Wyższa stopa zwrotu oznacza zwykle także większe ryzyko."
+      ]
+     },
+     "tr": {
+      "titel": "Birikim tutarını düşürün",
+      "kurz": "Seçenekleri karşılaştırın",
+      "meta": [
+       "**Nerede:** **Genel bakış**",
+       "**Süre:** 5 dakika"
+      ],
+      "ziel": "Birikim tutarı çok yüksekse hangi değişikliğin ne kadar etkili olduğunu burada görürsünüz.",
+      "schritte": [
+       "**Genel bakış** sayfasında **Birikim tutarını ne düşürür?** kartını bulun.",
+       "Seçenekleri karşılaştırın, örneğin daha geç emekli olmak veya her yıl biraz daha fazla biriktirmek.",
+       "**Artan birikim tutarını uygula** ile daha düşük başlar ve tutarı her yıl artırırsınız.",
+       "Diğer değişiklikleri giriş sayfalarında yapın."
+      ],
+      "gut": [
+       "Fikirlerinizi bir kopyada deneyin: başlangıç sayfası › **Daha fazla** › **Kopyala**.",
+       "Daha yüksek getiri genellikle daha yüksek risk demektir."
+      ]
+     },
+     "uk": {
+      "titel": "Зменшити суму заощаджень",
+      "kurz": "Порівняти можливості",
+      "meta": [
+       "**Де:** **Огляд**",
+       "**Тривалість:** 5 хвилин"
+      ],
+      "ziel": "Якщо сума заощаджень зависока, тут ви побачите, скільки дає кожна зміна.",
+      "schritte": [
+       "У розділі **Огляд** знайдіть картку **Що зменшує внесок?**.",
+       "Порівняйте можливості, наприклад пізніший вихід на пенсію або щороку трохи більші заощадження.",
+       "Із **Застосувати зростаючий внесок** ви починаєте з меншої суми та збільшуєте її щороку.",
+       "Інші зміни вносьте на сторінках введення."
+      ],
+      "gut": [
+       "Випробовуйте ідеї на копії: стартова сторінка › **Більше** › **Копіювати**.",
+       "Вища дохідність зазвичай означає і вищий ризик."
+      ]
+     },
+     "el": {
+      "titel": "Μειώστε τη μηνιαία αποταμίευση",
+      "kurz": "Συγκρίνετε τις επιλογές",
+      "meta": [
+       "**Πού:** **Επισκόπηση**",
+       "**Διάρκεια:** 5 λεπτά"
+      ],
+      "ziel": "Αν η μηνιαία αποταμίευση είναι πολύ υψηλή, βλέπετε εδώ πόσο βοηθά κάθε αλλαγή.",
+      "schritte": [
+       "Στο **Επισκόπηση** βρείτε την κάρτα **Τι μειώνει την αποταμίευση;**.",
+       "Συγκρίνετε τις επιλογές, για παράδειγμα σύνταξη αργότερα ή λίγο μεγαλύτερη αποταμίευση κάθε χρόνο.",
+       "Με **Εφαρμογή αυξανόμενης αποταμίευσης** ξεκινάτε χαμηλότερα και αυξάνετε το ποσό κάθε χρόνο.",
+       "Τις άλλες αλλαγές τις κάνετε στις σελίδες εισαγωγής."
+      ],
+      "gut": [
+       "Δοκιμάστε ιδέες σε ένα αντίγραφο: αρχική σελίδα › **Περισσότερα** › **Αντιγραφή**.",
+       "Μεγαλύτερη απόδοση σημαίνει συνήθως και μεγαλύτερο κίνδυνο."
+      ]
+     }
+    },
+    {
+     "key": "pdf-bericht",
+     "slug": "pdf-report",
+     "de": {
+      "titel": "PDF-Bericht erstellen",
+      "kurz": "Für deine Unterlagen oder ein Beratungsgespräch",
+      "meta": [
+       "**Wo:** **Bericht und Sichern**",
+       "**Dauer:** 2 Minuten"
+      ],
+      "ziel": "Du fasst deine Planung in einem PDF zusammen, mit Ergebnis, Annahmen und Jahreswerten.",
+      "schritte": [
+       "Öffne die Planung und wähle **Bericht und Sichern**.",
+       "Tippe auf **PDF-Bericht anzeigen** und prüfe den Bericht.",
+       "Speichere ihn mit **PDF-Bericht speichern**."
+      ],
+      "gut": [
+       "Der Bericht erscheint in der Sprache, die du in der App gewählt hast.",
+       "Ist im Überblick **Rechenweg anzeigen** eingeschaltet, enthält der Bericht auch den Rechenweg."
+      ]
+     },
+     "en": {
+      "titel": "Create a PDF report",
+      "kurz": "For your records or a meeting with an adviser",
+      "meta": [
+       "**Where:** **Report and backup**",
+       "**Time:** 2 minutes"
+      ],
+      "ziel": "You summarise your plan in a PDF with results, assumptions and annual figures.",
+      "schritte": [
+       "Open the plan and choose **Report and backup**.",
+       "Tap **Show PDF report** and check the report.",
+       "Save it with **Save PDF report**."
+      ],
+      "gut": [
+       "The report appears in the language you have chosen in the app.",
+       "If **Show calculation** is turned on in the overview, the report also contains the calculation."
+      ]
+     },
+     "fr": {
+      "titel": "Créer un rapport PDF",
+      "kurz": "Pour vos dossiers ou un entretien de conseil",
+      "meta": [
+       "**Où :** **Rapport et sauvegarde**",
+       "**Durée :** 2 minutes"
+      ],
+      "ziel": "Vous résumez votre planification dans un PDF avec résultats, hypothèses et valeurs annuelles.",
+      "schritte": [
+       "Ouvrez la planification et choisissez **Rapport et sauvegarde**.",
+       "Touchez **Afficher le rapport PDF** et vérifiez le rapport.",
+       "Enregistrez-le avec **Enregistrer le rapport PDF**."
+      ],
+      "gut": [
+       "Le rapport est établi dans la langue choisie dans l'application.",
+       "Si **Afficher le calcul** est activé dans l'aperçu, le rapport contient aussi le détail du calcul."
+      ]
+     },
+     "it": {
+      "titel": "Creare un rapporto PDF",
+      "kurz": "Per i tuoi documenti o un colloquio di consulenza",
+      "meta": [
+       "**Dove:** **Rapporto e salvataggio**",
+       "**Durata:** 2 minuti"
+      ],
+      "ziel": "Riassumi la tua pianificazione in un PDF con risultati, ipotesi e valori annuali.",
+      "schritte": [
+       "Apri la pianificazione e scegli **Rapporto e salvataggio**.",
+       "Tocca **Mostra rapporto PDF** e controlla il rapporto.",
+       "Salvalo con **Salva rapporto PDF**."
+      ],
+      "gut": [
+       "Il rapporto appare nella lingua scelta nell'app.",
+       "Se nella panoramica è attivo **Mostra il calcolo**, il rapporto contiene anche il calcolo dettagliato."
+      ]
+     },
+     "es": {
+      "titel": "Crear un informe PDF",
+      "kurz": "Para sus documentos o una reunión de asesoramiento",
+      "meta": [
+       "**Dónde:** **Informe y copia de seguridad**",
+       "**Duración:** 2 minutos"
+      ],
+      "ziel": "Resume su planificación en un PDF con resultados, supuestos y valores anuales.",
+      "schritte": [
+       "Abra la planificación y elija **Informe y copia de seguridad**.",
+       "Toque **Mostrar informe PDF** y revise el informe.",
+       "Guárdelo con **Guardar informe PDF**."
+      ],
+      "gut": [
+       "El informe aparece en el idioma elegido en la app.",
+       "Si en el resumen está activado **Mostrar el cálculo**, el informe incluye también el cálculo detallado."
+      ]
+     },
+     "pt": {
+      "titel": "Criar um relatório PDF",
+      "kurz": "Para os seus documentos ou uma reunião de aconselhamento",
+      "meta": [
+       "**Onde:** **Relatório e cópia de segurança**",
+       "**Duração:** 2 minutos"
+      ],
+      "ziel": "Resume o seu planeamento num PDF com resultados, pressupostos e valores anuais.",
+      "schritte": [
+       "Abra o planeamento e escolha **Relatório e cópia de segurança**.",
+       "Toque em **Mostrar relatório PDF** e verifique o relatório.",
+       "Guarde-o com **Guardar relatório PDF**."
+      ],
+      "gut": [
+       "O relatório aparece no idioma escolhido na aplicação.",
+       "Se **Mostrar o cálculo** estiver ativado na visão geral, o relatório inclui também o cálculo detalhado."
+      ]
+     },
+     "pl": {
+      "titel": "Utwórz raport PDF",
+      "kurz": "Do Twoich dokumentów lub na rozmowę z doradcą",
+      "meta": [
+       "**Gdzie:** **Raport i zabezpieczenie**",
+       "**Czas:** 2 minuty"
+      ],
+      "ziel": "Podsumowujesz swój plan w pliku PDF z wynikami, założeniami i wartościami rocznymi.",
+      "schritte": [
+       "Otwórz plan i wybierz **Raport i zabezpieczenie**.",
+       "Dotknij **Pokaż raport PDF** i sprawdź raport.",
+       "Zapisz go przyciskiem **Zapisz raport PDF**."
+      ],
+      "gut": [
+       "Raport powstaje w języku wybranym w aplikacji.",
+       "Jeśli w przeglądzie włączone jest **Pokaż obliczenie**, raport zawiera także szczegóły obliczeń."
+      ]
+     },
+     "tr": {
+      "titel": "PDF raporu oluşturun",
+      "kurz": "Belgeleriniz veya bir danışmanlık görüşmesi için",
+      "meta": [
+       "**Nerede:** **Rapor ve yedekleme**",
+       "**Süre:** 2 dakika"
+      ],
+      "ziel": "Planınızı sonuçlar, varsayımlar ve yıllık değerlerle birlikte bir PDF'de özetlersiniz.",
+      "schritte": [
+       "Planı açın ve **Rapor ve yedekleme** seçeneğini belirleyin.",
+       "**PDF raporunu göster** öğesine dokunun ve raporu kontrol edin.",
+       "**PDF raporunu kaydet** ile kaydedin."
+      ],
+      "gut": [
+       "Rapor, uygulamada seçtiğiniz dilde hazırlanır.",
+       "Genel bakışta **Hesaplamayı göster** açıksa rapor hesaplama ayrıntılarını da içerir."
+      ]
+     },
+     "uk": {
+      "titel": "Створити PDF-звіт",
+      "kurz": "Для ваших документів або консультації",
+      "meta": [
+       "**Де:** **Звіт і збереження**",
+       "**Тривалість:** 2 хвилини"
+      ],
+      "ziel": "Ви підсумовуєте свій план у PDF із результатами, припущеннями та річними значеннями.",
+      "schritte": [
+       "Відкрийте план і виберіть **Звіт і збереження**.",
+       "Торкніться **Показати PDF-звіт** і перевірте звіт.",
+       "Збережіть його кнопкою **Зберегти PDF-звіт**."
+      ],
+      "gut": [
+       "Звіт створюється мовою, вибраною в застосунку.",
+       "Якщо в огляді увімкнено **Показати розрахунок**, звіт містить і детальний розрахунок."
+      ]
+     },
+     "el": {
+      "titel": "Δημιουργήστε αναφορά PDF",
+      "kurz": "Για το αρχείο σας ή μια συμβουλευτική συνάντηση",
+      "meta": [
+       "**Πού:** **Αναφορά και αντίγραφο ασφαλείας**",
+       "**Διάρκεια:** 2 λεπτά"
+      ],
+      "ziel": "Συνοψίζετε το σχέδιό σας σε ένα PDF με αποτελέσματα, παραδοχές και ετήσιες τιμές.",
+      "schritte": [
+       "Ανοίξτε το σχέδιο και επιλέξτε **Αναφορά και αντίγραφο ασφαλείας**.",
+       "Πατήστε **Εμφάνιση αναφοράς PDF** και ελέγξτε την αναφορά.",
+       "Αποθηκεύστε την με **Αποθήκευση αναφοράς PDF**."
+      ],
+      "gut": [
+       "Η αναφορά εμφανίζεται στη γλώσσα που επιλέξατε στην εφαρμογή.",
+       "Αν στην επισκόπηση είναι ενεργό το **Εμφάνιση υπολογισμού**, η αναφορά περιέχει και τον αναλυτικό υπολογισμό."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
